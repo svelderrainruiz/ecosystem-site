@@ -1,0 +1,27 @@
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  test-alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send TEST alert
+        shell: python
+        env:
+          JUDGE_ALERT_NTFY_URL: ${{ secrets.JUDGE_ALERT_NTFY_URL }}
+        run: |
+          import os
+          import urllib.request
+
+          url = os.environ["JUDGE_ALERT_NTFY_URL"]
+          body = b"TEST (ignore): live alert test for judge-down.yml"
+          headers = {
+              "Title": "ALW judge TEST (ignore)",
+              "Content-Type": "text/plain; charset=utf-8",
+          }
+          request = urllib.request.Request(url, data=body, method="POST", headers=headers)
+          urllib.request.urlopen(request, timeout=30).read()
+          print("notification sent")
