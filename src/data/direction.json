@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:39+01:00",
+  "updated": "2026-12-01T16:43+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
   "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what is happening tonight, and what comes next.",
   "cta": {
@@ -59,7 +59,7 @@
       "items": [
         {
           "title": "A verification harness for the LabVIEW Benchmark Actor",
-          "text": "Built from the specifications of our three data-platform projects, the harness checks every benchmark measurement against its acceptance criteria before it is trusted, then carries the results over the [lbabus](https://github.com/svelderrainruiz/lbabus) coordination bus to the data platform. It follows the pattern of our record-and-replay work: a small, versioned, hash-pinned contract (values, units, requirement ids, wire shapes) that each project vendors and gates against. It lives in [labview-benchmark-actor](https://github.com/svelderrainruiz/labview-benchmark-actor).",
+          "text": "Built from the specifications of our three data-platform projects, the harness checks every benchmark measurement against its acceptance criteria before it is trusted, then carries the results over the [lbabus](https://github.com/svelderrainruiz/lbabus) coordination bus to the data platform. It follows the pattern of our record-and-replay work: a small, versioned, hash-pinned contract (values, units, requirement ids, wire shapes) that each project vendors and gates against. It lives in [labview-benchmark-actor](https://github.com/svelderrainruiz/labview-benchmark-actor). It reuses the zero-copy capture approach of that work, on the workstation or the laptop, as the reference for future integrations that need TDMS Advanced functions.",
           "provisional": true
         },
         { "text": "A sandboxed test suite for the ecosystem, Windows hygiene, and the first versioned ecosystem release, `v0.1.0`." },
