@@ -1,8 +1,10 @@
 ---
-// Starlight's Hero, with the direction block in front of it: the hero renders only on the splash home page, so the
-// direction is the first thing on the home page and the rest of the page stays as it was.
+// Starlight's Hero, with the direction block in front of it on the home page only (Starlight also gives its 404 page
+// a hero), so the direction is the first thing on the home page and the rest of the page stays as it was.
 import Default from '@astrojs/starlight/components/Hero.astro';
 import Block from './direction/Block.astro';
+
+const isHome = Astro.locals.starlightRoute.id === '';
 ---
-<Block />
+{isHome && <Block />}
 <Default><slot /></Default>

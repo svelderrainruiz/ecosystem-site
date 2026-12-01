@@ -12,7 +12,7 @@ editUrl: false
 > - **Versioned releases.** The SyRS specifies immutable releases tagged `vX.Y.Z` from `v0.1.0`, each carrying the installer kit, the `verify/` package, the pinned NSIS and CPython ZIPs, npTDMS with its pinned dependencies, the Windows build script and one `SHA256SUMS`. None exists yet: every release so far is an `installer-test-*` test kit.
 > - **Claim-verification loop.** `verify/` runs three steps against an Open WebUI server: a writer model proposes claims, each with a URL and a verbatim quote; a check without a model confirms the quote is on the page; a separate verifier model judges the claim. A claim is accepted only when both checks pass, failed claims get exactly one feedback round, and the run reports its precision.
 > - **Installer specification.** `docs/installer-spec/srs.md` now has 104 `INST-REQ` rows (102 in the copy below).
-> - **Concentrator.** A per-user Windows installer, `concentrator-v0.1.0`, that gives a laptop a concentrated status of the ecosystem, is in progress for 1 December. See the [Direction](/ecosystem-site/direction/) page.
+> - **Concentrator.** A per-user Windows installer, `concentrator-v0.1.0`, that gives a laptop one view of the ecosystem's status, had its code merged on 1 December ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)). See the [Direction](/ecosystem-site/direction/) page.
 
 *Source: the ecosystem wiki, `Home.md` at commit `56b9906`. This page is copied as it stands, links to wiki pages that the site doesn't carry go to the wiki.*
 

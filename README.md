@@ -43,11 +43,19 @@ Private members (RSR, mprr) appear as counts, export times and rule names only. 
 ## Direction
 
 The Direction page (`/direction/`) and the direction block at the top of the home page are written from one file,
-`src/data/direction.json`; to update the direction, edit only that file. `updated` is Amsterdam local time with its
-offset (`2026-12-01T17:00+01:00`); each milestone item's `status` is `done`, `in-progress` or `planned`; `members` needs
-exactly one line per member in `src/data/members.json`; `log` entries are dated `YYYY-MM-DD` and shown newest first. Text
-may mark code with backticks. The build fails on a malformed file, and `scripts/check-site.mjs` fails if either page
-lacks the update time. Readers who disagree open the `direction-feedback` issue form.
+`src/data/direction.json`; to update the direction, edit only that file.
+
+- `updated`: Amsterdam local time with its offset (`2026-12-01T17:00+01:00`); it must be a real Amsterdam time.
+- `milestone.items[].status`: `done`, `in-progress` or `planned`.
+- `next`: items grouped by period (`when`); the home page shows the first item of each group. An item's `provisional`
+  flag is for the editors and is never shown.
+- `cta`: the primary button and the secondary links.
+- `members`: exactly one line per member in `src/data/members.json`.
+- `log`: entries dated `YYYY-MM-DD`, shown newest first.
+- Text may use `code`, `**bold**` and `[label](url)`; a URL that starts with `/` is a page of this site and gets the base.
+
+The build fails on a malformed file, and `scripts/check-site.mjs` fails if either page lacks the update time. Readers who
+disagree open the `direction-feedback` issue form.
 
 `npm run sync` rewrites the copied wiki pages whole, so it also drops the dated site note at the top of
 `src/content/docs/members/ecosystem.md` (#18).

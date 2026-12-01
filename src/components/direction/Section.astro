@@ -2,9 +2,11 @@
 // One section of the Direction page, from src/data/direction.json. The headings stay in direction.mdx so that the
 // page's table of contents lists them; everything under them comes from the data file.
 import members from '../../data/members.json';
-import { data, feedbackUrl, log, memberName, updated } from './data';
+import { data, log, memberName, updated } from './data';
 import Text from './Text.astro';
 import Milestone from './Milestone.astro';
+import Next from './Next.astro';
+import Cta from './Cta.astro';
 
 interface Props { section: 'updated' | 'going' | 'milestone' | 'members' | 'next' | 'risks' | 'log' | 'feedback' }
 const { section } = Astro.props;
@@ -15,9 +17,14 @@ const memberLink = (id: string) => {
   if (m?.visibility === 'private') return m.summary ? `${base}${m.summary}` : null;
   return pages.includes(id) ? `${base}/members/${id}/` : null;
 };
+const feedback = data.cta.secondary.find((l) => l.url.includes('direction-feedback'));
 ---
 {section === 'updated' && (
-  <p class="d-updated">Updated <time datetime={updated.datetime}>{updated.shown}</time>. <Text text={data.headline} /></p>
+  <>
+    <p class="d-updated">Updated <time datetime={updated.datetime}>{updated.shown}</time></p>
+    <p><Text text={data.headline} /></p>
+    <Cta />
+  </>
 )}
 {section === 'going' && <ul>{data.going.map((t) => <li><Text text={t} /></li>)}</ul>}
 {section === 'milestone' && <Milestone />}
@@ -25,23 +32,29 @@ const memberLink = (id: string) => {
   <>
     <ul class="d-members">
       {data.members.map((m) => {
-        const href = memberLink(m.id);
-        return <li data-member-line={m.id}><strong>{href ? <a href={href}>{memberName(m.id)}</a> : memberName(m.id)}</strong>: <Text text={m.status} /></li>;
+        const link = memberLink(m.id);
+        return <li data-member-line={m.id}><strong>{link ? <a href={link}>{memberName(m.id)}</a> : memberName(m.id)}</strong>: <Text text={m.status} /></li>;
       })}
     </ul>
     {data.membersNote && <p class="d-note"><Text text={data.membersNote} /></p>}
   </>
 )}
-{section === 'next' && <ol>{data.next.map((t) => <li><Text text={t} /></li>)}</ol>}
+{section === 'next' && (
+  <>
+    <p class="d-note"><Text text={data.horizon} /></p>
+    <Next />
+  </>
+)}
 {section === 'risks' && <ul>{data.risks.map((t) => <li><Text text={t} /></li>)}</ul>}
 {section === 'log' && (
   <ul class="d-log">{log.map((e) => <li><time datetime={e.date}>{e.date}</time>: <Text text={e.text} /></li>)}</ul>
 )}
 {section === 'feedback' && (
-  <p>If any part of this direction looks wrong to you, say so: <a href={feedbackUrl}>open a direction feedback issue</a> on GitHub.
+  <p>If any part of this direction looks wrong to you, say so: {feedback ? <a href={feedback.url}>open a direction feedback issue</a> : 'open a direction feedback issue'} on GitHub.
   It asks which part of the direction, what is wrong, and what it should be. Issues are public, so leave out anything confidential.</p>
 )}
 <style>
+  .d-updated { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); }
   .d-updated time { font-weight: 600; }
   .d-note { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
   .d-log time { font-variant-numeric: tabular-nums; font-weight: 600; }

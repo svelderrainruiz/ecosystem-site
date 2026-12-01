@@ -5,6 +5,7 @@ import Text from './Text.astro';
 import StatusBadge from './StatusBadge.astro';
 ---
 <p class="d-milestone-title"><strong><Text text={data.milestone.title} /></strong></p>
+{data.milestone.intro && <p><Text text={data.milestone.intro} /></p>}
 <ul class="d-milestone">
   {data.milestone.items.map((item) => (
     <li data-milestone-item={item.label}>
