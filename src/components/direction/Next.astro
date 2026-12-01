@@ -1,18 +1,19 @@
 ---
-// "What's next", grouped by when. With `headlines`, only the first item of each group is shown (the home page block).
-// An item's "provisional" field is for the editors of the data file and is never shown.
+// "What's next", grouped by when. With `headlines`, only the first item of each group is shown (the home page block),
+// by its title when it has one. An item's "provisional" field is for the editors of the data file and is never shown.
 import { data } from './data';
 import Text from './Text.astro';
 interface Props { headlines?: boolean }
 const { headlines = false } = Astro.props;
+type Item = { title?: string; text: string };
 ---
 <dl class="d-next">
   {data.next.map((g) => (
     <>
       <dt>{g.when}</dt>
       <dd>
-        {headlines ? <Text text={g.items[0].text} />
-          : <ul>{g.items.map((i) => <li><Text text={i.text} /></li>)}</ul>}
+        {headlines ? ((g.items[0] as Item).title ? <Text text={(g.items[0] as Item).title!} /> : <Text text={g.items[0].text} />)
+          : <ul>{(g.items as Item[]).map((i) => <li>{i.title && <><strong><Text text={i.title} /></strong>. </>}<Text text={i.text} /></li>)}</ul>}
       </dd>
     </>
   ))}

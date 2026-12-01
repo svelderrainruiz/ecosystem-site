@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:31+01:00",
+  "updated": "2026-12-01T16:39+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
   "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what is happening tonight, and what comes next.",
   "cta": {
@@ -36,7 +36,7 @@
         "label": "c",
         "status": "in-progress",
         "text": "A per-user Windows installer, `concentrator-v0.1.0`, gives the laptop one view of the ecosystem: its members, the hand-off between agents, requirement progress and a local status page.",
-        "note": "Code merged at 16:22 ([ecosystem PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)); the release `concentrator-v0.1.0` is being published."
+        "note": "Code merged at 16:22 ([ecosystem PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)); the [concentrator-v0.1.0 release](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.0) was published at 16:23 as a pre-release, with the installer and its checksums. Installing it on the laptop and the demo are still to come."
       }
     ]
   },
@@ -57,7 +57,11 @@
     {
       "when": "Next week",
       "items": [
-        { "text": "Use the specifications of the three data-platform members (wei04, wei05, wei06) to build a harness that acts as an accuracy verifier and transport layer for the [LabVIEW Benchmark Actor](https://github.com/svelderrainruiz/labview-benchmark-actor).", "provisional": true },
+        {
+          "title": "A verification harness for the LabVIEW Benchmark Actor",
+          "text": "Built from the specifications of our three data-platform projects, the harness checks every benchmark measurement against its acceptance criteria before it is trusted, then carries the results over the [lbabus](https://github.com/svelderrainruiz/lbabus) coordination bus to the data platform. It follows the pattern of our record-and-replay work: a small, versioned, hash-pinned contract (values, units, requirement ids, wire shapes) that each project vendors and gates against. It lives in [labview-benchmark-actor](https://github.com/svelderrainruiz/labview-benchmark-actor).",
+          "provisional": true
+        },
         { "text": "A sandboxed test suite for the ecosystem, Windows hygiene, and the first versioned ecosystem release, `v0.1.0`." },
         { "text": "Wikis feeding the local AI assistants, toward zero paid AI overage." }
       ]
@@ -71,7 +75,7 @@
     { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
     { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
     { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
-    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (50 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)); the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (57 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)) and its `concentrator-v0.1.0` pre-release is published; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
   ],
   "membersNote": "Counts are the registry's, as on the member cards.",
   "risks": [
@@ -81,7 +85,7 @@
   "log": [
     {
       "date": "2026-12-01",
-      "text": "The laptop becomes a concentrator for the whole ecosystem. A draft SyRS (50 `SYS-REQ` rows) fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local AI assistants, and the goal of zero paid AI overage. The Direction page starts, and it now opens the home page."
+      "text": "The laptop becomes a concentrator for the whole ecosystem. A draft SyRS (57 `SYS-REQ` rows, 7 of them for the concentrator) fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local AI assistants, and the goal of zero paid AI overage. The Direction page starts, and it now opens the home page."
     },
     {
       "date": "2026-11-26",
