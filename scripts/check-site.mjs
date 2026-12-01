@@ -2,9 +2,10 @@
 // Run after `astro build` (npm run build does). Exit 1 on any finding.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { base } from '../site.config.mjs';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 // SITE_DIST points the same checks at another copy of the built site, for example a mirror of the deployed one.
 const dist = process.env.SITE_DIST ? resolve(process.env.SITE_DIST) : join(root, 'dist');
 if (!existsSync(dist)) { console.error('check-site: no dist/ (run astro build first)'); process.exit(2); }
@@ -136,6 +137,14 @@ for (const page of ['index.html', 'ecosystem/index.html']) {
     // Safe to build from the value: exportTime admits only digits, '-', ':', 'T' and 'Z'.
     if (!new RegExp(`<time datetime="${s.lastExport}"[^>]*>${shown}</time>`).test(inner)) fail(page, `the ${m.id} card does not show its export time "${shown}"`);
   }
+}
+
+// ---- 5. The Direction page and the home page's direction block both show the update time of src/data/direction.json
+const direction = JSON.parse(readFileSync(join(root, 'src/data/direction.json'), 'utf8'));
+for (const page of ['index.html', 'direction/index.html']) {
+  const file = join(dist, page);
+  if (!existsSync(file)) { fail(page, 'the page that carries the direction is missing'); continue; }
+  if (!readFileSync(file, 'utf8').includes(`<time datetime="${direction.updated}"`)) fail(page, `does not show the direction's update time "${direction.updated}"`);
 }
 
 if (findings.length) {

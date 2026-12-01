@@ -40,6 +40,18 @@ export time to the second, and a figure that isn't on the North-Star business ca
 
 Private members (RSR, mprr) appear as counts, export times and rule names only. Figures are relative.
 
+## Direction
+
+The Direction page (`/direction/`) and the direction block at the top of the home page are written from one file,
+`src/data/direction.json`; to update the direction, edit only that file. `updated` is Amsterdam local time with its
+offset (`2026-12-01T17:00+01:00`); each milestone item's `status` is `done`, `in-progress` or `planned`; `members` needs
+exactly one line per member in `src/data/members.json`; `log` entries are dated `YYYY-MM-DD` and shown newest first. Text
+may mark code with backticks. The build fails on a malformed file, and `scripts/check-site.mjs` fails if either page
+lacks the update time. Readers who disagree open the `direction-feedback` issue form.
+
+`npm run sync` rewrites the copied wiki pages whole, so it also drops the dated site note at the top of
+`src/content/docs/members/ecosystem.md` (#18).
+
 ## License
 
 This repository is licensed under the BSD Zero Clause License ([LICENSE](LICENSE), SPDX `0BSD`), the same license as

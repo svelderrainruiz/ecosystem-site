@@ -1,0 +1,6 @@
+---
+import { parts } from './data';
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{parts(text).map((p) => (p.code ? <code>{p.text}</code> : p.text))}

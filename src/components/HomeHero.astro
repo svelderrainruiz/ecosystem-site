@@ -1,0 +1,8 @@
+---
+// Starlight's Hero, with the direction block in front of it: the hero renders only on the splash home page, so the
+// direction is the first thing on the home page and the rest of the page stays as it was.
+import Default from '@astrojs/starlight/components/Hero.astro';
+import Block from './direction/Block.astro';
+---
+<Block />
+<Default><slot /></Default>

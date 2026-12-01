@@ -1,0 +1,36 @@
+name: Direction feedback
+description: Tell us where the direction on the Direction page looks wrong.
+title: "Direction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reading the [Direction page](https://svelderrainruiz.github.io/ecosystem-site/direction/). This issue is public: leave out anything confidential.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part of the direction?
+      options:
+        - Where the ecosystem is going
+        - Current milestone
+        - Member status
+        - What's next
+        - Risks and open decisions
+        - Direction log
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Quote the line you mean, and say why it is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What should it be?
+      description: The direction you think is right, and what would show it.
+    validations:
+      required: true

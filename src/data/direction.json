@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-01T17:00+01:00",
+  "headline": "The ecosystem versions a Windows toolchain through immutable GitHub releases, keeps this site current with it, and turns its wikis into knowledge for local AI personas, so that paid AI usage falls toward zero overage.",
+  "going": [
+    "The `ecosystem` repository versions a Windows toolchain through immutable GitHub releases.",
+    "This site stays current with that repository: its wiki pages and its releases.",
+    "The members' wikis serve as knowledge for local AI personas, so that paid AI usage falls toward zero overage over successive challenges.",
+    "A System Requirements Specification (SyRS, `SYS-REQ` ids) keeps the ecosystem from drifting from its standard."
+  ],
+  "milestone": {
+    "title": "1 Dec 2026, demo tonight: the laptop becomes an ecosystem concentrator",
+    "items": [
+      {
+        "label": "a",
+        "status": "done",
+        "text": "The laptop's Windows Sandbox opens the workstation's local Open WebUI.",
+        "note": "Proven on 1 Dec with a separate sandbox account."
+      },
+      {
+        "label": "b",
+        "status": "in-progress",
+        "text": "The laptop opens a third-party Open WebUI that neither the workstation nor the commander manages, and the installer keeps that entry point current.",
+        "note": ""
+      },
+      {
+        "label": "c",
+        "status": "in-progress",
+        "text": "A versioned per-user Windows installer (`concentrator-v0.1.0`) gives the laptop a concentrated status of the ecosystem: members, handoff, requirements progress and a local status page.",
+        "note": "Target: tonight."
+      }
+    ]
+  },
+  "members": [
+    { "id": "repo-standards-review", "status": "The standard every member is assessed against. Next: a new release whose consumer kit generates system-requirement wiki pages." },
+    { "id": "projectbuddy", "status": "Hosts the wiki generator and checker; pins RSR `v0.12.0`." },
+    { "id": "labview-benchmark-actor", "status": "VS Code extension 1.6.7 on GitHub and the Marketplace; pins RSR `v0.12.0`." },
+    { "id": "vi-history-suite", "status": "VS Code extension for VI history; pins RSR `v0.14.0`." },
+    { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
+    { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
+    { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (50 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator installer lands tonight; no versioned release (`v0.1.0`) exists yet." }
+  ],
+  "membersNote": "Counts are the registry's, as on the member cards.",
+  "next": [
+    "Concentrator `v0.1.0` release and demo (tonight).",
+    "A new repo-standards release pinned into the ecosystem kit, with system-requirement wiki pages.",
+    "The data platform's remaining requirements: a single database access path, SCRAM-only database authentication, and measured mutation-test budgets.",
+    "A sandboxed ecosystem test suite, Windows hygiene, and the first versioned ecosystem release (`v0.1.0`).",
+    "Wikis feeding local personas, toward zero overage."
+  ],
+  "risks": [
+    "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days.",
+    "The live demo depends on tonight's installer."
+  ],
+  "log": [
+    {
+      "date": "2026-12-01",
+      "text": "The laptop becomes an ecosystem concentrator. The ecosystem gains a draft SyRS (50 `SYS-REQ` rows) that fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local personas, and zero overage. This Direction page starts."
+    },
+    {
+      "date": "2026-11-26",
+      "text": "The briefing \"Specification-Driven Design for Scalable AI Tooling\" is published, with the local LLM loop and markers as a human-to-agent hand-off."
+    },
+    {
+      "date": "2026-11-25",
+      "text": "`ecosystem` (the Ecosystem Runner installer) joins as the eighth member, and its whole installer specification is published."
+    },
+    {
+      "date": "2026-11-19",
+      "text": "The site goes live: every member is shown against one wiki standard, `rsr/ecosystem-wiki-standard@8`."
+    }
+  ]
+}
