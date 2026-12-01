@@ -1,0 +1,90 @@
+/* Site theme: an ink-tinted neutral ramp, one signal-amber accent, IBM Plex Sans and Mono (self-hosted).
+   Design pass with unslop by Damir Sokolovsky (CC BY 4.0), https://github.com/heydamir/unslop */
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+:root {
+  --sl-font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sl-font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Dark: ink ramp */
+  --sl-color-white: #eef0f5;
+  --sl-color-gray-1: #dde1ea;
+  --sl-color-gray-2: #a3a9b8;
+  --sl-color-gray-3: #8a91a3;
+  --sl-color-gray-4: #4a5163;
+  --sl-color-gray-5: #262b38;
+  --sl-color-gray-6: #1a1e28;
+  --sl-color-gray-7: #11141c;
+  --sl-color-black: #0b0d14;
+  --sl-color-accent-low: #33260f;
+  --sl-color-accent: #d99a2b;
+  --sl-color-accent-high: #f3c779;
+  --sl-color-green-high: #6fd49c;
+  --sl-color-orange-high: #f0b25a;
+
+  --u-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --u-lamp-done: #4cc38a;
+  --u-lamp-progress: #e3a33a;
+  --u-lamp-planned: #8a91a3;
+  --u-radius-control: 8px;
+  --u-radius-card: 12px;
+}
+
+:root[data-theme='light'] {
+  --sl-color-white: #111827;
+  --sl-color-gray-1: #1f2937;
+  --sl-color-gray-2: #4b5565;
+  --sl-color-gray-3: #5f6879;
+  --sl-color-gray-4: #9aa3b5;
+  --sl-color-gray-5: #d8dde6;
+  --sl-color-gray-6: #eceff4;
+  --sl-color-gray-7: #f5f7fa;
+  --sl-color-black: #ffffff;
+  --sl-color-accent-low: #fbecd0;
+  --sl-color-accent: #8f5300;
+  --sl-color-accent-high: #6a3d00;
+  --sl-color-green-high: #157a43;
+  --sl-color-orange-high: #8f5300;
+  --u-lamp-done: #16a34a;
+  --u-lamp-progress: #b86e00;
+  --u-lamp-planned: #6b7487;
+}
+
+/* Type: hierarchy from size and colour, weights 400 to 600, no italic emphasis */
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6), h1#_top, .hero h1 { font-weight: 500; letter-spacing: -0.01em; }
+.sl-markdown-content :is(h3, h4, h5, h6) { letter-spacing: 0; }
+.sl-markdown-content :is(em, i) { font-style: normal; color: var(--sl-color-gray-2); }
+.sl-markdown-content strong { font-weight: 600; }
+.sl-markdown-content :is(td, th, code) { font-variant-numeric: tabular-nums; }
+.site-title { font-weight: 500; color: var(--sl-color-white); }
+
+/* Controls: one radius per size, no pills, colour-only transitions */
+.sl-link-button { border-radius: var(--u-radius-control) !important; font-weight: 500; transition: background-color 150ms var(--u-ease), border-color 150ms var(--u-ease), color 150ms var(--u-ease); }
+.sl-link-button:active { transform: scale(0.98); }
+a { transition: color 150ms var(--u-ease); }
+:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 2px; }
+
+/* Active navigation: a surface step with an accent edge, not a filled block */
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-white);
+  box-shadow: inset 2px 0 0 var(--sl-color-text-accent);
+  font-weight: 500;
+}
+.sidebar-content a { border-radius: 6px; }
+
+/* Status lamp: the signature. A small solid dot like a channel LED, always followed by its text label */
+.u-lamp { display: inline-flex; align-items: center; gap: 8px; font-size: var(--sl-text-xs); color: var(--sl-color-gray-2); white-space: nowrap; }
+.u-lamp::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--u-lamp-planned); box-shadow: 0 0 0 1px color-mix(in srgb, var(--sl-color-white) 14%, transparent); }
+.u-lamp.done::before, .u-lamp.public::before { background: var(--u-lamp-done); }
+.u-lamp.in-progress::before, .u-lamp.private::before { background: var(--u-lamp-progress); }
+
+/* Attribution footer line */
+.u-attrib { margin-top: 16px; font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+.u-attrib a { color: inherit; }

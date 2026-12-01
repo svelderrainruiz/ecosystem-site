@@ -3,10 +3,4 @@ import { statusLabel } from './data';
 interface Props { status: string }
 const { status } = Astro.props;
 ---
-<span class={`d-badge ${status}`}>{statusLabel[status]}</span>
-<style>
-  .d-badge { display: inline-block; font-size: var(--sl-text-xs); font-weight: 600; padding: 0.05rem 0.55rem; border-radius: 1rem; border: 1px solid currentColor; white-space: nowrap; }
-  .d-badge.done { color: var(--sl-color-green-high); }
-  .d-badge.in-progress { color: var(--sl-color-orange-high); }
-  .d-badge.planned { color: var(--sl-color-gray-3); }
-</style>
+<span class={`u-lamp ${status}`}>{statusLabel[status]}</span>

@@ -11,7 +11,8 @@ export default defineConfig({
       title: 'Ecosystem',
       description: 'A standardized wiki for every member of the ecosystem, and what it measured.',
       // The home page's hero carries the direction block in front of it (src/data/direction.json).
-      components: { Hero: './src/components/HomeHero.astro' },
+      components: { Hero: './src/components/HomeHero.astro', Footer: './src/components/Footer.astro' },
+      customCss: ['./src/styles/theme.css'],
       sidebar: [
         { label: 'Direction', link: '/direction/' },
         { label: 'Briefing: Spec-Driven Design', link: '/briefing/' },

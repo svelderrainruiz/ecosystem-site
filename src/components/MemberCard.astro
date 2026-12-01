@@ -22,7 +22,7 @@ const exportedShown = exportedAt && `${exportedAt.slice(0, 10)} ${exportedAt.sli
 <article class="card" data-member-id={id}>
   <header>
     <h3>{member.name}</h3>
-    <span class={`badge ${isPublic ? 'public' : 'private'}`}>{member.visibility}</span>
+    <span class={`u-lamp ${isPublic ? 'public' : 'private'}`}>{member.visibility}</span>
   </header>
   <p class="role">{member.role}</p>
   <ul class="facts">
@@ -46,20 +46,18 @@ const exportedShown = exportedAt && `${exportedAt.slice(0, 10)} ${exportedAt.sli
   {!isPublic && <p class="note">Private: counts only.{member.summary && (<> <a href={`${base}${member.summary}`}>Public summary</a></>)}</p>}
 </article>
 <style>
-  .card { margin: 0; border: 1px solid var(--sl-color-gray-5); border-radius: 0.5rem; padding: 1rem; background: var(--sl-color-bg-nav); }
-  header { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; }
-  h3 { margin: 0; font-size: var(--sl-text-lg); }
-  .badge { font-size: var(--sl-text-xs); padding: 0.1rem 0.5rem; border-radius: 1rem; border: 1px solid var(--sl-color-gray-4); }
-  .badge.public { color: var(--sl-color-green-high); }
-  .badge.private { color: var(--sl-color-orange-high); }
-  .role { margin: 0.4rem 0; color: var(--sl-color-gray-2); }
-  .facts { list-style: none; padding: 0; margin: 0.5rem 0; font-size: var(--sl-text-sm); }
-  .facts li { display: flex; justify-content: space-between; gap: 1rem; margin: 0; padding: 0.15rem 0; border-bottom: 1px solid var(--sl-color-gray-6); }
+  .card { margin: 0; border: 1px solid var(--sl-color-hairline); border-radius: var(--u-radius-card); padding: 20px; background: var(--sl-color-bg-nav); display: flex; flex-direction: column; gap: 8px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  h3 { margin: 0; font-size: var(--sl-text-lg); font-weight: 500; }
+  .role { margin: 0; color: var(--sl-color-gray-2); }
+  .facts { list-style: none; padding: 0; margin: 4px 0; font-size: var(--sl-text-sm); }
+  .facts li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 4px 0; border-bottom: 1px solid var(--sl-color-hairline); }
+  .facts li span:last-child { font-family: var(--sl-font-mono); font-size: var(--sl-text-xs); font-variant-numeric: tabular-nums; text-align: right; }
   .facts li span:first-child { color: var(--sl-color-gray-3); }
   /* The export time is the one long value: keep it whole, and drop it to its own right-aligned line when the card is narrow. */
   .facts li.export { flex-wrap: wrap; row-gap: 0; }
   .facts li.export span:last-child { margin-left: auto; white-space: nowrap; }
-  .rules code { margin-right: 0.3rem; }
+  .rules code { margin-right: 4px; }
   .note { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
-  p { margin: 0.4rem 0; }
+  p { margin: 0; }
 </style>
