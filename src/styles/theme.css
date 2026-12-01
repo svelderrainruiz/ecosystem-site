@@ -88,3 +88,7 @@ a { transition: color 150ms var(--u-ease); }
 /* Attribution footer line */
 .u-attrib { margin-top: 16px; font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
 .u-attrib a { color: inherit; }
+
+/* Home: the direction block already closes with a hairline and 48px, so the hero below it starts at the section step, not a second band. */
+.d-block + .hero { padding-block: 0 48px; }
+

@@ -54,9 +54,11 @@ const exportedShown = exportedAt && `${exportedAt.slice(0, 10)} ${exportedAt.sli
   .facts li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 4px 0; border-bottom: 1px solid var(--sl-color-hairline); }
   .facts li span:last-child { font-family: var(--sl-font-mono); font-size: var(--sl-text-xs); font-variant-numeric: tabular-nums; text-align: right; }
   .facts li span:first-child { color: var(--sl-color-gray-3); }
-  /* The export time is the one long value: keep it whole, and drop it to its own right-aligned line when the card is narrow. */
-  .facts li.export { flex-wrap: wrap; row-gap: 0; }
-  .facts li.export span:last-child { margin-left: auto; white-space: nowrap; }
+  /* The export time is the one long value: keep it on the label's row (the label may wrap) and let it wrap only on phones. */
+  .facts li.export { flex-wrap: nowrap; gap: 8px; align-items: baseline; }
+  .facts li.export span:first-child { flex: 1 1 min-content; }
+  .facts li.export span:last-child { flex: 0 1 auto; min-width: 0; font-size: 11px; letter-spacing: -0.02em; white-space: nowrap; overflow-wrap: anywhere; }
+  @media (max-width: 30rem) { .facts li.export span:last-child { white-space: normal; } }
   .rules code { margin-right: 4px; }
   .note { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
   p { margin: 0; }
