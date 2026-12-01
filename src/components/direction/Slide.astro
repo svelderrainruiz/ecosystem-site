@@ -32,7 +32,7 @@ const lead = (t: string) => parts(t).find((p) => p.kind === 'bold')?.text ?? t;
 <style>
   .d-slide {
     --sl-text-xs: 15px; --sl-text-sm: 18px; --sl-text-base: 20px;
-    --sl-color-text-accent: #1d4ed8; --sl-color-black: #fff; --sl-color-white: #0f172a;
+    --sl-color-text-accent: #8f5300; --sl-color-black: #fff; --sl-color-white: #0f172a;
     --sl-color-green-high: #15803d; --sl-color-orange-high: #c2410c; --sl-color-gray-3: #64748b;
     font-size: 18px; line-height: 1.28; display: flex; flex-direction: column; gap: 10px;
   }
@@ -42,11 +42,12 @@ const lead = (t: string) => parts(t).find((p) => p.kind === 'bold')?.text ?? t;
   .d-slide-cols { display: grid; grid-template-columns: 2fr 3fr; gap: 28px; }
   .d-slide-going { margin: 0 0 10px; }
   .d-slide :global(.d-milestone) { margin: 6px 0 0; }
-  .d-slide :global(.d-milestone em) { font-size: 15px; color: #475569; }
+  .d-slide :global(.d-note-inline) { font-size: 14px; color: #475569; }
+  .d-slide :global(.d-milestone li) { grid-template-columns: 84px 1fr; gap: 8px; }
   .d-slide :global(.d-milestone-title + p) { display: none; }
   .d-slide :global(.d-next dt) { margin-top: 4px; }
   .d-slide :global(.d-cta) { margin: 4px 0 0; }
-  .d-slide :global(.sl-link-button) { display: inline-flex; align-items: center; gap: 0.4em; padding: 0.4em 1.1em; border-radius: 999px; border: 1px solid; text-decoration: none; font-weight: 600; }
-  .d-slide :global(.sl-link-button.primary) { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  .d-slide :global(.sl-link-button) { display: inline-flex; align-items: center; gap: 0.4em; padding: 0.4em 1.1em; border-radius: 8px; border: 1px solid; text-decoration: none; font-weight: 500; }
+  .d-slide :global(.sl-link-button.primary) { background: #8f5300; border-color: #8f5300; color: #fff; }
   .d-slide :global(.sl-link-button svg) { width: 1em; height: 1em; }
 </style>

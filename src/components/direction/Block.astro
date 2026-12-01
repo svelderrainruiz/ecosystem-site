@@ -1,6 +1,7 @@
 ---
 // The home page's front-door direction block: the update time, where the ecosystem is going, the current milestone,
 // what's next (the headline of each period) and the call to action, all from src/data/direction.json.
+// Beside it sits the ecosystem's real link graph (public/briefing/ecosystem-graph.svg), the one bright element.
 import { data, updated } from './data';
 import Text from './Text.astro';
 import Milestone from './Milestone.astro';
@@ -10,19 +11,49 @@ import Cta from './Cta.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <section class="d-block" aria-labelledby="direction-block">
-  <h2 id="direction-block">Where the ecosystem is going</h2>
-  <p class="d-updated">Updated <time datetime={updated.datetime}>{updated.shown}</time></p>
-  <p><Text text={data.headline} /></p>
-  <ul>{data.going.map((t) => <li><Text text={t} /></li>)}</ul>
-  <Milestone />
-  <p><strong>What's next</strong> <span class="d-horizon"><Text text={data.horizon} /></span></p>
-  <Next headlines />
-  <Cta />
-  <p><a href={`${base}/direction/`}>The full direction: every next step, member status, risks and the direction log</a> · <a href={`${base}/briefing/slides/`}>The briefing slides</a></p>
+  <div class="d-intro">
+    <h2 id="direction-block">Where the ecosystem is going</h2>
+    <p class="d-updated">Updated <time datetime={updated.datetime}>{updated.shown}</time></p>
+    <p class="d-headline"><Text text={data.headline} /></p>
+    <ul class="d-going">{data.going.map((t) => <li><Text text={t} /></li>)}</ul>
+  </div>
+  <figure class="d-graph">
+    <img src={`${base}/briefing/ecosystem-graph.svg`} width="1600" height="900" alt="Link graph of the ecosystem's six public member wikis, one colour per member, joined by one ecosystem hub" />
+    <figcaption>The public member wikis as one link graph, one colour per member</figcaption>
+  </figure>
+  <div class="d-milestone-col"><Milestone /></div>
+  <div class="d-next-col">
+    <p class="d-next-head"><strong>What's next</strong> <span class="d-horizon"><Text text={data.horizon} /></span></p>
+    <Next headlines />
+  </div>
+  <div class="d-actions">
+    <Cta />
+    <p><a href={`${base}/direction/`}>The full direction: every next step, member status, risks and the direction log</a> · <a href={`${base}/briefing/slides/`}>The briefing slides</a></p>
+  </div>
 </section>
 <style>
-  .d-block { border: 1px solid var(--sl-color-accent); border-radius: 0.5rem; padding: 1rem 1.25rem; margin: 0 0 2rem; background: var(--sl-color-bg-nav); }
-  .d-block h2 { margin-top: 0; }
+  .d-block { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 40px; margin: 0 0 48px; padding: 0 0 40px; border-bottom: 1px solid var(--sl-color-hairline); }
+  .d-block > * { margin: 0; }
+  .d-intro h2 { margin: 0; font-size: var(--sl-text-3xl); font-weight: 500; line-height: 1.15; }
+  .d-intro > * + * { margin-top: 12px; }
+  .d-headline { font-size: var(--sl-text-lg); color: var(--sl-color-gray-1); }
+  .d-going { padding-left: 20px; color: var(--sl-color-gray-2); }
+  .d-going li + li { margin-top: 8px; }
+  .d-going :global(strong) { color: var(--sl-color-white); font-weight: 500; }
   .d-updated, .d-horizon { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); }
-  .d-updated time { font-weight: 600; }
+  .d-updated time { font-family: var(--sl-font-mono); font-weight: 400; color: var(--sl-color-white); }
+  .d-graph { align-self: start; border-radius: 16px; padding: 8px; background: #0b0d14; border: 1px solid color-mix(in srgb, #eef0f5 10%, transparent); }
+  .d-graph img { display: block; width: 100%; height: auto; border-radius: 8px; }
+  .d-graph figcaption { padding: 8px 8px 4px; font-family: var(--sl-font-mono); font-size: var(--sl-text-xs); color: #a3a9b8; }
+  .d-milestone-col, .d-next-col { padding: 20px; border-radius: 12px; background: var(--sl-color-bg-nav); border: 1px solid var(--sl-color-hairline); }
+  .d-milestone-col :global(.d-milestone) { margin: 8px 0 0; }
+  .d-next-head { margin: 0; }
+  .d-block :global(a:not(.sl-link-button)) { color: var(--sl-color-text-accent); }
+  .d-actions { grid-column: 1 / -1; }
+  .d-actions :global(.d-cta) { margin-top: 0; }
+  .d-actions p { margin: 8px 0 0; font-size: var(--sl-text-sm); }
+  @media (max-width: 50rem) {
+    .d-block { grid-template-columns: minmax(0, 1fr); }
+    .d-intro h2 { font-size: var(--sl-text-2xl); }
+  }
 </style>

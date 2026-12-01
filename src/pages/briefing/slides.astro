@@ -5,10 +5,11 @@
 // The first slide is the direction, from src/data/direction.json (the same source as the home page and /direction/).
 import { Content } from '../../content/docs/briefing.mdx';
 import DirectionSlide from '../../components/direction/Slide.astro';
+import '../../styles/theme.css';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -26,31 +27,33 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <button id="deck-next" type="button" aria-label="Next slide">›</button>
       <span id="deck-timer" hidden></span>
       <span class="deck-help">← → move · N notes · F full screen · P presenter</span>
+      <span class="deck-attrib">Design pass with <a href="https://github.com/heydamir/unslop">unslop</a> by Damir Sokolovsky (CC BY 4.0)</span>
     </div>
     <div id="deck-progress"></div>
   </body>
 </html>
 
 <style is:global>
-  html, body { margin: 0; height: 100%; background: #e2e8f0; color: #0f172a; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  :root { --sl-color-text-accent: var(--sl-color-accent); }
+  html, body { margin: 0; height: 100%; background: #eceff4; color: #111827; font-family: var(--sl-font); }
   #deck-src { display: none; }
   #deck-stage { position: fixed; inset: 0 0 40px 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-  #deck { position: relative; flex: none; width: 1280px; height: 720px; background: #fff; box-shadow: 0 10px 40px rgba(15, 23, 42, 0.25); transform-origin: center center; }
+  #deck { position: relative; flex: none; width: 1280px; height: 720px; background: #fff; box-shadow: 0 8px 24px rgba(11, 13, 20, 0.12); transform-origin: center center; }
   .slide { position: absolute; inset: 0; box-sizing: border-box; padding: 40px 64px 56px; overflow: hidden; display: none; font-size: 28px; line-height: 1.35; }
   .slide.on { display: flex; flex-direction: column; gap: 0; }
-  .slide h2 { font-size: 42px; line-height: 1.15; margin: 0; padding-left: 18px; border-left: 8px solid #2563eb; }
-  .slide-body { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .slide h2 { font-size: 42px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0; padding-left: 20px; border-left: 4px solid #8f5300; }
+  .slide-body { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; gap: 20px; }
   .slide ul, .slide ol { margin: 2px 0; padding-left: 1.2em; }
   .slide li { margin: 3px 0; }
   .slide p { margin: 3px 0; }
-  .slide a { color: #1d4ed8; }
+  .slide a { color: #8f5300; }
   .slide img { max-width: 100%; }
   .slide .b-pageonly { display: none; }
   .slide table { border-collapse: collapse; font-size: 22px; }
-  .slide th, .slide td { border-bottom: 1px solid #cbd5e1; padding: 6px 12px; text-align: left; }
-  .slide code { font-size: 0.85em; background: #f1f5f9; padding: 0 0.25em; border-radius: 4px; }
+  .slide th, .slide td { border-bottom: 1px solid #d8dde6; padding: 6px 12px; text-align: left; }
+  .slide code { font-size: 0.85em; background: #eceff4; padding: 0 4px; border-radius: 4px; font-family: var(--sl-font-mono); }
   .slide .b-cover { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: -40px -64px -56px; padding: 48px 72px; border-radius: 0; }
-  .slide .b-title { font-size: 56px; }
+  .slide .b-title { font-size: 56px; letter-spacing: -0.03em; }
   .slide .b-sub { font-size: 26px; max-width: 1000px; }
   .slide .b-meta { font-size: 20px; }
   .slide .b-flow, .slide .b-chain, .slide .b-timeline, .slide .b-tiles, .slide .b-hub { font-size: 25px; }
@@ -71,7 +74,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .slide .b-box { box-sizing: border-box; height: 100%; padding: 18px 22px; }
   .slide .b-flow > div, .slide .b-chain > div, .slide .b-timeline > div { padding: 20px 14px; min-height: 118px; display: flex; flex-direction: column; justify-content: center; }
   .slide .b-flow small, .slide .b-chain small, .slide .b-timeline small { font-size: 20px; margin-top: 6px; }
-  .slide .b-banner { font-size: 27px; background: #eff6ff; padding: 12px 20px; border-radius: 0 10px 10px 0; }
+  .slide .b-banner { font-size: 27px; background: #fbecd0; padding: 12px 20px; border-radius: 0 10px 10px 0; }
   .slide .b-fromto { font-size: 28px; gap: 14px 22px; }
   .slide .b-fromto > div { padding: 16px 22px; }
   .slide .b-shot img { max-height: 200px; width: auto; }
@@ -92,18 +95,20 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .slide .b-steps { font-size: 25px; }
   .slide .b-steps > div { padding: 18px 20px; }
   .slide .b-steps strong { margin-bottom: 6px; }
-  #deck-bar { position: fixed; left: 0; right: 0; bottom: 0; height: 40px; box-sizing: border-box; display: flex; gap: 16px; align-items: center; padding: 0 16px; font-size: 14px; background: #0f172a; color: #cbd5e1; }
-  #deck-bar a { color: #93c5fd; }
-  #deck-bar button { background: none; border: 1px solid #475569; color: #e2e8f0; border-radius: 6px; font-size: 16px; line-height: 1; padding: 2px 10px; cursor: pointer; }
+  #deck-bar { position: fixed; left: 0; right: 0; bottom: 0; height: 40px; box-sizing: border-box; display: flex; gap: 16px; align-items: center; padding: 0 16px; font-size: 14px; background: #0b0d14; color: #a3a9b8; }
+  #deck-bar a { color: #f3c779; }
+  #deck-bar button { background: none; border: 1px solid #4a5163; color: #eef0f5; border-radius: 6px; font-size: 16px; line-height: 1; padding: 2px 10px; cursor: pointer; }
   #deck-bar .deck-help { margin-left: auto; opacity: 0.7; }
-  #deck-progress { position: fixed; left: 0; bottom: 40px; height: 4px; width: 0; background: #2563eb; transition: width 0.2s; }
-  #deck-notes { position: fixed; right: 16px; bottom: 56px; width: min(560px, 45vw); max-height: 45vh; overflow: auto; box-sizing: border-box; padding: 16px 20px; border-radius: 10px; background: #0f172a; color: #f8fafc; font-size: 18px; line-height: 1.5; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
-  #deck-notes a { color: #93c5fd; }
+  #deck-bar .deck-attrib { opacity: 0.7; }
+  #deck-bar .deck-attrib a { color: inherit; }
+  #deck-progress { position: fixed; left: 0; bottom: 40px; height: 4px; width: 0; background: #8f5300; transition: width 0.2s; }
+  #deck-notes { position: fixed; right: 16px; bottom: 56px; width: min(560px, 45vw); max-height: 45vh; overflow: auto; box-sizing: border-box; padding: 16px 20px; border-radius: 10px; background: #0b0d14; color: #eef0f5; font-size: 18px; line-height: 1.5; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+  #deck-notes a { color: #f3c779; }
   #deck-notes .b-notes-label { display: none; }
-  #deck-notes .deck-next { color: #fbbf24; font-weight: 700; }
+  #deck-notes .deck-next { color: #f3c779; font-weight: 500; }
   body.presenter #deck-stage { right: 42vw; }
   body.presenter #deck-notes { top: 16px; bottom: 56px; width: calc(42vw - 32px); max-height: none; font-size: 22px; }
-  body.presenter #deck-timer { color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; }
+  body.presenter #deck-timer { color: #fff; font-weight: 500; font-variant-numeric: tabular-nums; }
 </style>
 
 <script>
