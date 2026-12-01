@@ -42,7 +42,7 @@ Private members (RSR, mprr) appear as counts, export times and rule names only. 
 
 ## Direction
 
-The Direction page (`/direction/`) and the direction block at the top of the home page are written from one file,
+The Direction page (`/direction/`), the direction block at the top of the home page and the first briefing slide are written from one file,
 `src/data/direction.json`; to update the direction, edit only that file.
 
 - `updated`: Amsterdam local time with its offset (`2026-12-01T17:00+01:00`); it must be a real Amsterdam time.
@@ -54,7 +54,7 @@ The Direction page (`/direction/`) and the direction block at the top of the hom
 - `log`: entries dated `YYYY-MM-DD`, shown newest first.
 - Text may use `code`, `**bold**` and `[label](url)`; a URL that starts with `/` is a page of this site and gets the base.
 
-The build fails on a malformed file, and `scripts/check-site.mjs` fails if either page lacks the update time. Readers who
+The build fails on a malformed file, and `scripts/check-site.mjs` fails if any of them lacks the update time. Readers who
 disagree open the `direction-feedback` issue form.
 
 `npm run sync` rewrites the copied wiki pages whole, so it also drops the dated site note at the top of

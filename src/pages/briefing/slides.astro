@@ -2,7 +2,9 @@
 // Presents the briefing page (src/content/docs/briefing.mdx) as slides: the content is split at each horizontal rule,
 // so the page and the slides can never differ. Keys: arrows, Page Up/Down and Space move; Home/End jump; N shows the
 // notes; F toggles full screen; P opens a presenter window that follows this one and shows the notes and a timer.
+// The first slide is the direction, from src/data/direction.json (the same source as the home page and /direction/).
 import { Content } from '../../content/docs/briefing.mdx';
+import DirectionSlide from '../../components/direction/Slide.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <!doctype html>
@@ -14,7 +16,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <meta name="description" content="Discover how specification-driven design can turn AI-assisted coding into a robust and scalable CI/CD ecosystem for LabVIEW benchmarking." />
   </head>
   <body>
-    <div id="deck-src"><Content /></div>
+    <div id="deck-src"><DirectionSlide /><Content /></div>
     <div id="deck-stage"><div id="deck"></div></div>
     <aside id="deck-notes" hidden></aside>
     <div id="deck-bar">

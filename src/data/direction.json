@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:43+01:00",
+  "updated": "2026-12-01T17:00+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
   "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what is happening tonight, and what comes next.",
   "cta": {
@@ -24,7 +24,7 @@
         "label": "a",
         "status": "done",
         "text": "From inside Windows Sandbox (an isolated, throwaway Windows desktop), the laptop opens the AI chat (Open WebUI) that runs on a private workstation.",
-        "note": "Proven on 1 Dec with a separate sandbox account."
+        "note": "Proven on 1 Dec with a separate sandbox account. Tonight's demo goes further: the sandbox also gets VS Code with the [LabVIEW Benchmark Actor](https://github.com/svelderrainruiz/labview-benchmark-actor), and a local AI assistant (the actor's own bridge to a local Ollama model) is started over SSH inside the sandbox and collects the benchmark series through the actor's MCP tools (MCP: the protocol AI assistants use to call tools)."
       },
       {
         "label": "b",
@@ -44,7 +44,8 @@
     {
       "when": "Tonight (1 Dec)",
       "items": [
-        { "text": "Release `concentrator-v0.1.0` and demo it live." }
+        { "text": "Release `concentrator-v0.1.0` and demo it live." },
+        { "text": "In the same demo, a local AI assistant inside Windows Sandbox runs the LabVIEW Benchmark Actor in VS Code and collects a benchmark series through the actor's own tools." }
       ]
     },
     {
@@ -85,7 +86,7 @@
   "log": [
     {
       "date": "2026-12-01",
-      "text": "The laptop becomes a concentrator for the whole ecosystem. A draft SyRS (57 `SYS-REQ` rows, 7 of them for the concentrator) fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local AI assistants, and the goal of zero paid AI overage. The Direction page starts, and it now opens the home page."
+      "text": "The laptop becomes a concentrator for the whole ecosystem. A draft SyRS (57 `SYS-REQ` rows, 7 of them for the concentrator) fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local AI assistants, and the goal of zero paid AI overage. The Direction page starts, and it now opens the home page and the briefing slides. Tonight's demo scope grows: a local AI assistant in the sandbox drives the LabVIEW Benchmark Actor."
     },
     {
       "date": "2026-11-26",

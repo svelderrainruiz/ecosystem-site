@@ -139,9 +139,9 @@ for (const page of ['index.html', 'ecosystem/index.html']) {
   }
 }
 
-// ---- 5. The Direction page and the home page's direction block both show the update time of src/data/direction.json
+// ---- 5. The Direction page, the home page's direction block and the first briefing slide show the update time of src/data/direction.json
 const direction = JSON.parse(readFileSync(join(root, 'src/data/direction.json'), 'utf8'));
-for (const page of ['index.html', 'direction/index.html']) {
+for (const page of ['index.html', 'direction/index.html', 'briefing/slides/index.html']) {
   const file = join(dist, page);
   if (!existsSync(file)) { fail(page, 'the page that carries the direction is missing'); continue; }
   if (!readFileSync(file, 'utf8').includes(`<time datetime="${direction.updated}"`)) fail(page, `does not show the direction's update time "${direction.updated}"`);
