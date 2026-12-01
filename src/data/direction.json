@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T18:42+01:00",
+  "updated": "2026-12-01T21:12+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
-  "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what is happening tonight, and what comes next.",
+  "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what was done on 1 December, and what comes next.",
   "cta": {
     "primary": { "label": "Install the ecosystem", "url": "https://github.com/svelderrainruiz/ecosystem/releases" },
     "secondary": [
@@ -17,7 +17,7 @@
     "**This site stays current** with the releases and the wikis."
   ],
   "milestone": {
-    "title": "Tonight, 1 Dec 2026: one laptop sees the whole ecosystem",
+    "title": "Definition of done, met 1 Dec 2026: one laptop sees the whole ecosystem",
     "intro": "The laptop becomes a concentrator: one machine that gathers the status of every member in one place.",
     "items": [
       {
@@ -36,16 +36,17 @@
         "label": "c",
         "status": "done",
         "text": "A versioned per-user Windows installer, the concentrator, gives the laptop one view of the ecosystem: its members, the hand-off between agents, requirement progress and a local status page.",
-        "note": "[Concentrator 0.1.2](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.2) is published as a pre-release in the ecosystem's Releases, after 0.1.0 and 0.1.1. The live demo is at 21:00 Amsterdam time tonight."
+        "note": "[Concentrator 0.1.3](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.3) is published as a pre-release in the ecosystem's Releases, after 0.1.0, 0.1.1 and 0.1.2. The live demo on 1 December 2026 is done: in the sandbox persona check, the final check passed at 21:02:13 Amsterdam."
       }
     ]
   },
   "next": [
     {
-      "when": "Tonight (1 Dec)",
+      "when": "Next steps after the 1 December demo",
       "items": [
-        { "text": "Demo the concentrator live at 21:00 Amsterdam time." },
-        { "text": "In the same demo, a local AI assistant inside Windows Sandbox drives the LabVIEW Benchmark Actor in VS Code and collects a benchmark series through the actor's own tools." }
+        { "text": "A design note for the verification harness of the LabVIEW Benchmark Actor: how it checks each benchmark measurement against its acceptance criteria and carries the results over lbabus." },
+        { "text": "A proof packet for the shared repository standard: the standard's own project applies the standard to its own repository and gathers the evidence in one place." },
+        { "text": "A follow-up for the concentrator: retry a third-party download that fails on first use. Planned, not released yet." }
       ]
     },
     {
@@ -76,14 +77,17 @@
     { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
     { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
     { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
-    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (57 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached `concentrator-v0.1.2` that evening; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (57 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached `concentrator-v0.1.3` that evening; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
   ],
   "membersNote": "Counts are the registry's, as on the member cards.",
   "risks": [
-    "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days, so item (b) cannot be shown during that window.",
-    "Tonight's live demo at 21:00 Amsterdam time has not happened yet."
+    "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days, so item (b) cannot be shown during that window."
   ],
   "log": [
+    {
+      "date": "2026-12-01",
+      "text": "Night: the live demo is done. With concentrator 0.1.3, the local AI assistant in the sandbox read the benchmark series from the LabVIEW Benchmark Actor and matched its viewer; the final check passed at 21:02:13 Amsterdam. Next: the harness design note, a proof packet for the shared repository standard, and a download retry for the concentrator."
+    },
     {
       "date": "2026-12-01",
       "text": "Evening: milestones (a), (b) and (c) are done. The concentrator installer reached 0.1.2 through upgrades that keep the configuration, and a local AI assistant in the sandbox reads the benchmark series from the LabVIEW Benchmark Actor and matches its viewer. The live demo follows at 21:00 Amsterdam time."
