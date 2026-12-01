@@ -70,4 +70,17 @@
   .b-stats > div { border: 1px solid var(--b-line); border-radius: 12px; padding: 0.8rem 1rem; }
   .b-stats strong { display: block; font-size: 2.2em; line-height: 1.1; color: var(--b-accent); }
   .b-links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; }
+
+  @media print {
+    :root { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    header.header, .sidebar-pane, .right-sidebar-container, mobile-starlight-toc,
+    starlight-toc, starlight-theme-select, site-search, .pagination-links, a.skip-link { display: none !important; }
+    .sl-markdown-content .sl-heading-wrapper { break-after: avoid; page-break-after: avoid; }
+    .sl-markdown-content :is(.b-cover, .b-tiles, .b-flow, .b-chain, .b-timeline, .b-hub, .b-cols, .b-steps, .b-stats, .b-fromto, .b-graph, .b-shot, figure, table, tr) {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .sl-markdown-content details.b-notes { display: none !important; }
+    .sl-markdown-content thead { display: table-header-group; }
+  }
 </style>

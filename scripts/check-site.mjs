@@ -1,8 +1,9 @@
 // Build-time check over dist/: fails on a broken internal link or anchor, and on private-content leaks.
-// Run after `astro build` (npm run build does). Exit 1 on any finding.
+// Run after the site and briefing PDF builds (npm run build does). Exit 1 on any finding.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { base } from '../site.config.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -66,6 +67,28 @@ const sources = [
   ['src/data/status.json', JSON.stringify(status)],
   ...walk(join(root, 'src/content/docs')).map((f) => [relative(root, f), readFileSync(f, 'utf8')]),
 ];
+const briefingPdf = join(dist, 'briefing', 'briefing.pdf');
+if (!existsSync(briefingPdf)) {
+  fail('briefing/briefing.pdf', 'the generated briefing PDF is missing');
+} else {
+  const loadingTask = getDocument({ data: new Uint8Array(readFileSync(briefingPdf)) });
+  const document = await loadingTask.promise;
+  const pdfText = [];
+  for (let pageNumber = 1; pageNumber <= document.numPages; pageNumber++) {
+    const page = await document.getPage(pageNumber);
+    const content = await page.getTextContent();
+    pdfText.push(content.items.map((item) => item.str).join(' '));
+  }
+  await loadingTask.destroy();
+  const content = pdfText.join('\n');
+  sources.push(['briefing/briefing.pdf', content]);
+  if (!content.includes('Briefing updated 1 December 2026')) {
+    fail('briefing/briefing.pdf', 'does not contain the current briefing date');
+  }
+  if (!content.includes('paid additional use began')) {
+    fail('briefing/briefing.pdf', 'does not contain the reported day-one experiment result');
+  }
+}
 const rules = [
   ['absolute dollar amount', /(?:US\$|USD\s?|\$)\s?\d/i],
   ['absolute AIU amount', /\d[\d,.]*\s*(?:AIU|AI Units)\b/i],
