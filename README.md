@@ -12,9 +12,13 @@ a card is the newest snapshot's acceptance time, shown in UTC to the second.
 npm ci --ignore-scripts          # exact, locked install
 npm run status                   # regenerate src/data/status.json (read-only SELECTs; needs the registry settings below)
 npm run sync                     # re-copy the public wiki pages into src/content/docs
-npm run build                    # astro build, then scripts/check-site.mjs
+npm run build                    # build the site, render the briefing PDF, then run scripts/check-site.mjs
 npm run preview                  # serve dist/ locally, under the site base
 ```
+
+The build renders an A4 PDF at `/briefing/briefing.pdf` with Playwright Chromium. On a fresh local install, run
+`npx playwright install chromium` once; the Pages workflow installs Chromium itself. `check-site.mjs` extracts and
+leak-checks the generated PDF text along with the site pages.
 
 Publishing: a push to `main` runs `.github/workflows/pages.yml`, which builds and checks the site and deploys it only if
 the check passes. Pull requests are built and checked but never deployed. Updating the site is therefore: regenerate
