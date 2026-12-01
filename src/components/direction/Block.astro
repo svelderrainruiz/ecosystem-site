@@ -1,0 +1,28 @@
+---
+// The home page's front-door direction block: the update time, where the ecosystem is going, the current milestone,
+// what's next (the headline of each period) and the call to action, all from src/data/direction.json.
+import { data, updated } from './data';
+import Text from './Text.astro';
+import Milestone from './Milestone.astro';
+import Next from './Next.astro';
+import Cta from './Cta.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<section class="d-block" aria-labelledby="direction-block">
+  <h2 id="direction-block">Where the ecosystem is going</h2>
+  <p class="d-updated">Updated <time datetime={updated.datetime}>{updated.shown}</time></p>
+  <p><Text text={data.headline} /></p>
+  <ul>{data.going.map((t) => <li><Text text={t} /></li>)}</ul>
+  <Milestone />
+  <p><strong>What's next</strong> <span class="d-horizon"><Text text={data.horizon} /></span></p>
+  <Next headlines />
+  <Cta />
+  <p><a href={`${base}/direction/`}>The full direction: every next step, member status, risks and the direction log</a></p>
+</section>
+<style>
+  .d-block { border: 1px solid var(--sl-color-accent); border-radius: 0.5rem; padding: 1rem 1.25rem; margin: 0 0 2rem; background: var(--sl-color-bg-nav); }
+  .d-block h2 { margin-top: 0; }
+  .d-updated, .d-horizon { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); }
+  .d-updated time { font-weight: 600; }
+</style>

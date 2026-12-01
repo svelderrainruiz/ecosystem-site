@@ -1,0 +1,20 @@
+---
+// Renders the milestone items with their status badges; used by the Direction page and the home page's block.
+import { data } from './data';
+import Text from './Text.astro';
+import StatusBadge from './StatusBadge.astro';
+---
+<p class="d-milestone-title"><strong><Text text={data.milestone.title} /></strong></p>
+{data.milestone.intro && <p><Text text={data.milestone.intro} /></p>}
+<ul class="d-milestone">
+  {data.milestone.items.map((item) => (
+    <li data-milestone-item={item.label}>
+      <StatusBadge status={item.status} />
+      <span>({item.label}) <Text text={item.text} />{item.note && <> <em><Text text={item.note} /></em></>}</span>
+    </li>
+  ))}
+</ul>
+<style>
+  .d-milestone { list-style: none; padding: 0; }
+  .d-milestone li { display: flex; gap: 0.6rem; align-items: baseline; margin: 0.4rem 0; }
+</style>

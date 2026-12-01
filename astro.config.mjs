@@ -10,7 +10,10 @@ export default defineConfig({
     starlight({
       title: 'Ecosystem',
       description: 'A standardized wiki for every member of the ecosystem, and what it measured.',
+      // The home page's hero carries the direction block in front of it (src/data/direction.json).
+      components: { Hero: './src/components/HomeHero.astro' },
       sidebar: [
+        { label: 'Direction', link: '/direction/' },
         { label: 'Briefing: Spec-Driven Design', link: '/briefing/' },
         { label: 'Ecosystem', link: '/ecosystem/' },
         {

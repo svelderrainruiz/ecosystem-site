@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-01T16:43+01:00",
+  "horizon": "The next two weeks, through mid-December 2026.",
+  "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what is happening tonight, and what comes next.",
+  "cta": {
+    "primary": { "label": "Install the ecosystem", "url": "https://github.com/svelderrainruiz/ecosystem/releases" },
+    "secondary": [
+      { "label": "Read the briefing", "url": "/briefing/" },
+      { "label": "Disagree with the direction?", "url": "https://github.com/svelderrainruiz/ecosystem-site/issues/new?template=direction-feedback.yml" }
+    ]
+  },
+  "going": [
+    "**Versioned Windows tools.** The ecosystem's Windows toolchain ships as numbered GitHub releases that never change once published, so you can install an exact version and check every file against its published checksum.",
+    "**Kept to one standard.** A system requirements specification (SyRS: the list of what the ecosystem as a whole must do, one numbered line each, `SYS-REQ-001` onwards) keeps every member from drifting from the standard.",
+    "**Local AI assistants.** The members' wikis become the knowledge of AI assistants that run on your own machine (we call them personas), so that more questions are answered locally.",
+    "**Goal: zero paid AI overage.** Each challenge should need less paid AI than the one before, until paid AI use stays within its plan. This is a goal, not a result yet.",
+    "**This site stays current** with the releases and the wikis."
+  ],
+  "milestone": {
+    "title": "Tonight, 1 Dec 2026: one laptop sees the whole ecosystem",
+    "intro": "The laptop becomes a concentrator: one machine that gathers the status of every member in one place.",
+    "items": [
+      {
+        "label": "a",
+        "status": "done",
+        "text": "From inside Windows Sandbox (an isolated, throwaway Windows desktop), the laptop opens the AI chat (Open WebUI) that runs on a private workstation.",
+        "note": "Proven on 1 Dec with a separate sandbox account."
+      },
+      {
+        "label": "b",
+        "status": "in-progress",
+        "text": "The laptop also opens a third-party Open WebUI that neither the workstation nor we manage, and the installer keeps that entry point up to date.",
+        "note": ""
+      },
+      {
+        "label": "c",
+        "status": "in-progress",
+        "text": "A per-user Windows installer, `concentrator-v0.1.0`, gives the laptop one view of the ecosystem: its members, the hand-off between agents, requirement progress and a local status page.",
+        "note": "Code merged at 16:22 ([ecosystem PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)); the [concentrator-v0.1.0 release](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.0) was published at 16:23 as a pre-release, with the installer and its checksums. Installing it on the laptop and the demo are still to come."
+      }
+    ]
+  },
+  "next": [
+    {
+      "when": "Tonight (1 Dec)",
+      "items": [
+        { "text": "Release `concentrator-v0.1.0` and demo it live." }
+      ]
+    },
+    {
+      "when": "This week",
+      "items": [
+        { "text": "A new release of the shared repository standard, pinned into the ecosystem kit, that writes one wiki page per system requirement." },
+        { "text": "The data platform's remaining requirements: a single database access path, SCRAM-only database sign-in (no password sent in the clear), and measured mutation-test budgets." }
+      ]
+    },
+    {
+      "when": "Next week",
+      "items": [
+        {
+          "title": "A verification harness for the LabVIEW Benchmark Actor",
+          "text": "Built from the specifications of our three data-platform projects, the harness checks every benchmark measurement against its acceptance criteria before it is trusted, then carries the results over the [lbabus](https://github.com/svelderrainruiz/lbabus) coordination bus to the data platform. It follows the pattern of our record-and-replay work: a small, versioned, hash-pinned contract (values, units, requirement ids, wire shapes) that each project vendors and gates against. It lives in [labview-benchmark-actor](https://github.com/svelderrainruiz/labview-benchmark-actor). It reuses the zero-copy capture approach of that work, on the workstation or the laptop, as the reference for future integrations that need TDMS Advanced functions.",
+          "provisional": true
+        },
+        { "text": "A sandboxed test suite for the ecosystem, Windows hygiene, and the first versioned ecosystem release, `v0.1.0`." },
+        { "text": "Wikis feeding the local AI assistants, toward zero paid AI overage." }
+      ]
+    }
+  ],
+  "members": [
+    { "id": "repo-standards-review", "status": "The standard every member is assessed against. Next: a release whose consumer kit writes system-requirement wiki pages." },
+    { "id": "projectbuddy", "status": "Hosts the wiki generator and checker; pins RSR `v0.12.0`." },
+    { "id": "labview-benchmark-actor", "status": "VS Code extension 1.6.7 on GitHub and the Marketplace; pins RSR `v0.12.0`." },
+    { "id": "vi-history-suite", "status": "VS Code extension for VI history; pins RSR `v0.14.0`." },
+    { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
+    { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
+    { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (57 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)) and its `concentrator-v0.1.0` pre-release is published; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
+  ],
+  "membersNote": "Counts are the registry's, as on the member cards.",
+  "risks": [
+    "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days, so item (b) cannot be shown during that window.",
+    "Tonight's live demo depends on tonight's installer release."
+  ],
+  "log": [
+    {
+      "date": "2026-12-01",
+      "text": "The laptop becomes a concentrator for the whole ecosystem. A draft SyRS (57 `SYS-REQ` rows, 7 of them for the concentrator) fixes the direction: immutable versioned releases, a site that stays current, wikis as knowledge for local AI assistants, and the goal of zero paid AI overage. The Direction page starts, and it now opens the home page."
+    },
+    {
+      "date": "2026-11-26",
+      "text": "The briefing \"Specification-Driven Design for Scalable AI Tooling\" is published, with the local LLM loop and markers as a human-to-agent hand-off."
+    },
+    {
+      "date": "2026-11-25",
+      "text": "`ecosystem` (the Ecosystem Runner installer) joins as the eighth member, and its whole installer specification is published."
+    },
+    {
+      "date": "2026-11-19",
+      "text": "The site goes live: every member is shown against one wiki standard, `rsr/ecosystem-wiki-standard@8`."
+    }
+  ]
+}

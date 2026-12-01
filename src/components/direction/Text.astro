@@ -1,0 +1,9 @@
+---
+import { parts } from './data';
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{parts(text).map((p) => p.kind === 'code' ? <code>{p.text}</code>
+  : p.kind === 'bold' ? <strong>{p.text}</strong>
+  : p.kind === 'link' ? <a href={p.url}>{p.text}</a>
+  : p.text)}
