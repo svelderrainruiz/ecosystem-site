@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T21:12+01:00",
+  "updated": "2026-12-04T02:35+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
-  "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what was done on 1 December, and what comes next.",
+  "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what was done up to 4 December, and what comes next.",
   "cta": {
     "primary": { "label": "Install the ecosystem", "url": "https://github.com/svelderrainruiz/ecosystem/releases" },
     "secondary": [
@@ -46,7 +46,7 @@
       "items": [
         { "text": "A design note for the verification harness of the LabVIEW Benchmark Actor: how it checks each benchmark measurement against its acceptance criteria and carries the results over lbabus." },
         { "text": "A proof packet for the shared repository standard: the standard's own project applies the standard to its own repository and gathers the evidence in one place." },
-        { "text": "A follow-up for the concentrator: retry a third-party download that fails on first use. Planned, not released yet." }
+        { "text": "The first partner: a kickoff issue on the ecosystem repository guides him to install the LabVIEW Benchmark Actor 2.0.1 with the concentrator's partner choice, capture a LabVIEW launch with a Desktop Execution Trace Toolkit (DETT) trace on his own hardware, and return the results in a pull request." }
       ]
     },
     {
@@ -72,18 +72,22 @@
   "members": [
     { "id": "repo-standards-review", "status": "The standard every member is assessed against. Next: a release whose consumer kit writes system-requirement wiki pages." },
     { "id": "projectbuddy", "status": "Hosts the wiki generator and checker; pins RSR `v0.12.0`." },
-    { "id": "labview-benchmark-actor", "status": "VS Code extension 1.6.7 on GitHub and the Marketplace; pins RSR `v0.12.0`." },
+    { "id": "labview-benchmark-actor", "status": "VS Code extension 2.0.1 on GitHub and the Marketplace; pins RSR `v0.15.0`." },
     { "id": "vi-history-suite", "status": "VS Code extension for VI history; pins RSR `v0.14.0`." },
     { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
     { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
     { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
-    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (57 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached `concentrator-v0.1.3` that evening; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (65 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached [concentrator 0.2.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.2.0) on 4 Dec, whose partner choice installs only the pinned LabVIEW Benchmark Actor 2.0.1 into VS Code; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
   ],
   "membersNote": "Counts are the registry's, as on the member cards.",
   "risks": [
     "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days, so item (b) cannot be shown during that window."
   ],
   "log": [
+    {
+      "date": "2026-12-04",
+      "text": "The LabVIEW Benchmark Actor 2.0.1 is on GitHub and the Marketplace. [Concentrator 0.2.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.2.0) adds a partner choice to the installer: it installs only the pinned LabVIEW Benchmark Actor 2.0.1 into VS Code, after checking its size and SHA-256, and adds no status server, Startup entry or Sandbox. Since 1 December, [concentrator 0.1.4](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.4) retries a transient failure when the persona downloads its pinned kit, and serves the last status page while it refreshes. Next: the first partner's kickoff."
+    },
     {
       "date": "2026-12-01",
       "text": "Night: the live demo is done. With concentrator 0.1.3, the local AI assistant in the sandbox read the benchmark series from the LabVIEW Benchmark Actor and matched its viewer; the final check passed at 21:02:13 Amsterdam. Next: the harness design note, a proof packet for the shared repository standard, and a download retry for the concentrator."
