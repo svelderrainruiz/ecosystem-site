@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:35+01:00",
+  "updated": "2026-12-04T11:46+01:00",
   "horizon": "The next two weeks, through mid-December 2026.",
   "headline": "Tools for LabVIEW and test-automation engineers who want AI help that follows a written specification. Here is where they are going, what was done up to 4 December, and what comes next.",
   "cta": {
@@ -77,13 +77,17 @@
     { "id": "mprr", "status": "Private: 184 software requirements and 148 tests in the registry, counts only." },
     { "id": "lbabus", "status": "The coordination bus CLI: 8 requirements; pins RSR `v0.12.0`." },
     { "id": "repo-standards-review-consumer-kit", "status": "The consumer template; its `wiki_generate.py` does not yet write the system scope." },
-    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (65 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached [concentrator 0.2.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.2.0) on 4 Dec, whose partner choice installs only the pinned LabVIEW Benchmark Actor 2.0.1 into VS Code; the first versioned ecosystem release (`v0.1.0`) does not exist yet." }
+    { "id": "ecosystem", "status": "Gained a draft SyRS of the whole ecosystem (66 `SYS-REQ` rows, none verified yet) and the `verify/` claim-verification loop. The concentrator's code merged on 1 Dec ([PR #14](https://github.com/svelderrainruiz/ecosystem/pull/14)), and its pre-releases reached [concentrator 0.3.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.3.0) on 4 Dec, whose persona can read the derived files of the operator's canonical LabVIEW Benchmark Actor capture. Since 0.2.0, its partner choice installs only the pinned LabVIEW Benchmark Actor 2.0.1 into VS Code. The first versioned ecosystem release (`v0.1.0`) does not exist yet." }
   ],
   "membersNote": "Counts are the registry's, as on the member cards.",
   "risks": [
     "The third-party Open WebUI endpoint is scheduled offline from 1 Dec 23:00 for at least two days, so item (b) cannot be shown during that window."
   ],
   "log": [
+    {
+      "date": "2026-12-04",
+      "text": "[Concentrator 0.3.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.3.0) lets the Benchmark Actor persona read the operator's canonical capture. On the laptop, it derives files from one LabVIEW Benchmark Actor capture: the DETT events, the NI I/O Trace calls, the stage 6 verdict, and the resource and GPU samples, each source pinned by its SHA-256. With `persona_canonical` on, it maps them read-only into the persona's Sandbox, and a local model on the workstation looks for findings. The persona's first run on the capture raised two issues in the LabVIEW Benchmark Actor ([#169](https://github.com/svelderrainruiz/labview-benchmark-actor/issues/169), [#170](https://github.com/svelderrainruiz/labview-benchmark-actor/issues/170)). The SyRS gains `SYS-REQ-066` for it. Next: the first partner's results."
+    },
     {
       "date": "2026-12-04",
       "text": "The LabVIEW Benchmark Actor 2.0.1 is on GitHub and the Marketplace. [Concentrator 0.2.0](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.2.0) adds a partner choice to the installer: it installs only the pinned LabVIEW Benchmark Actor 2.0.1 into VS Code, after checking its size and SHA-256, and adds no status server, Startup entry or Sandbox. Since 1 December, [concentrator 0.1.4](https://github.com/svelderrainruiz/ecosystem/releases/tag/concentrator-v0.1.4) retries a transient failure when the persona downloads its pinned kit, and serves the last status page while it refreshes. Next: the first partner's kickoff."
