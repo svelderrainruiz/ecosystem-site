@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-25T11:57:32Z",
+  "dependency_track": {
+    "projects_total": 177,
+    "automation_projects": 49,
+    "violations_total": 264,
+    "violations_by_policy": {
+      "ecosystem-boundary-only": 46,
+      "repo-branch-protection-missing": 44,
+      "req-not-implemented": 102,
+      "require-companion-wiki": 72
+    },
+    "automation_cves": {
+      "critical": 27,
+      "high": 433,
+      "medium": 149,
+      "low": 19,
+      "total": 628
+    }
+  },
+  "training_schema": {
+    "runs_total": 3,
+    "runs_by_status": {
+      "queued": 3
+    },
+    "evaluations_total": 0,
+    "evaluations_passed": 0,
+    "wiki_publications_total": 0,
+    "dataset_items_total": 123
+  },
+  "wiki_sync": {
+    "repo": "github.com/svelderrainruiz/ecosystem-ops.wiki",
+    "head_sha": "8a6480f92085",
+    "published_entries": 0,
+    "publish_gate_open": false
+  }
+}

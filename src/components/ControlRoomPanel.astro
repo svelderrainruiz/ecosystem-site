@@ -1,0 +1,71 @@
+---
+import fs from 'node:fs';
+
+const snapPath = new URL('../data/control-room.json', import.meta.url);
+const snap = fs.existsSync(snapPath)
+  ? JSON.parse(fs.readFileSync(snapPath, 'utf8'))
+  : null;
+
+const dt = snap?.dependency_track ?? {
+  projects_total: 0,
+  automation_projects: 0,
+  violations_total: 0,
+  violations_by_policy: {},
+  automation_cves: { critical: 0, high: 0, medium: 0, low: 0, total: 0 },
+};
+const tr = snap?.training_schema ?? {
+  runs_total: 0,
+  evaluations_passed: 0,
+  evaluations_total: 0,
+  wiki_publications_total: 0,
+  dataset_items_total: 0,
+};
+const ws = snap?.wiki_sync ?? {
+  repo: 'ecosystem-ops.wiki',
+  head_sha: 'n/a',
+  published_entries: 0,
+  publish_gate_open: false,
+};
+---
+
+<section class="control-room-panel" aria-label="Ecosystem Control Room">
+  <header>
+    <h2>Control Room Telemetry</h2>
+    <p>Snapshot: <code>{snap?.generated_at ?? 'unavailable'}</code> · Wiki HEAD: <code>{ws.head_sha}</code></p>
+  </header>
+
+  <div class="cr-grid">
+    <article>
+      <h3>Dependency-Track</h3>
+      <ul>
+        <li>Active violations: <strong>{dt.violations_total}</strong></li>
+        <li>req-not-implemented: <strong>{dt.violations_by_policy['req-not-implemented'] ?? 0}</strong></li>
+        <li>require-companion-wiki: <strong>{dt.violations_by_policy['require-companion-wiki'] ?? 0}</strong></li>
+        <li>:automation CVEs: <strong>{dt.automation_cves.total}</strong> (C:{dt.automation_cves.critical} / H:{dt.automation_cves.high})</li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Training Gate (Postgres)</h3>
+      <ul>
+        <li>Runs: <strong>{tr.runs_total}</strong> · Items: <strong>{tr.dataset_items_total}</strong></li>
+        <li>Passed evals: <strong>{tr.evaluations_passed}</strong> / {tr.evaluations_total}</li>
+        <li>Wiki publications: <strong>{tr.wiki_publications_total}</strong></li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Wiki Sync Gate</h3>
+      <ul>
+        <li>Publish gate: <strong>{ws.publish_gate_open ? 'OPEN' : 'CLOSED'}</strong></li>
+        <li>Published entries: <strong>{ws.published_entries}</strong></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<style>
+  .control-room-panel { border: 1px solid currentColor; padding: 1rem; margin: 1.5rem 0; }
+  .cr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+  .cr-grid ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+</style>
