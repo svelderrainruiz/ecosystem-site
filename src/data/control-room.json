@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-26T03:04:13Z",
+  "generated_at": "2026-12-26T03:28:06Z",
   "dependency_track": {
     "projects_total": 177,
     "automation_projects": 49,
-    "violations_total": 139,
+    "violations_total": 117,
     "violations_by_policy": {
       "ecosystem-boundary-only": 3,
-      "repo-branch-protection-missing": 22,
       "req-not-implemented": 102,
       "require-companion-wiki": 12
     },
