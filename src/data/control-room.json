@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T02:21:19Z",
+  "generated_at": "2026-12-26T03:04:13Z",
   "dependency_track": {
     "projects_total": 177,
     "automation_projects": 49,
-    "violations_total": 146,
+    "violations_total": 139,
     "violations_by_policy": {
       "ecosystem-boundary-only": 3,
       "repo-branch-protection-missing": 22,
       "req-not-implemented": 102,
-      "require-companion-wiki": 19
+      "require-companion-wiki": 12
     },
     "automation_cves": {
-      "critical": 27,
-      "high": 433,
-      "medium": 149,
-      "low": 19,
-      "total": 628
+      "critical": 23,
+      "high": 395,
+      "medium": 107,
+      "low": 4,
+      "total": 529
     }
   },
   "training_schema": {
