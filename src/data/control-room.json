@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T14:34:13Z",
+  "generated_at": "2026-12-28T15:05:26Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "50852bae2889b2f6a63c2c5cc7e5a91f553d6dd61f3513350a775932b159363a",
+  "snapshot_sha256": "e4bb005d8c3434831ff26acfc3ad4a85f8189711932211509e10fa0fdedee6dc",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -223,7 +223,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 25.226,
+    "age_hours": 25.746,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -252,10 +252,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 49,
-    "latest_id": "D-2026-12-28-18",
-    "latest_at": "2026-12-28T15:32:00+01:00",
-    "ledger_sha256": "0fb7a0b07165cde90e251a2560e1ccaba70690f3578fea99eedd08efa69974ec"
+    "total": 50,
+    "latest_id": "D-2026-12-28-19",
+    "latest_at": "2026-12-28T16:04:00+01:00",
+    "ledger_sha256": "93dc63fb87ed544ba166d71ad2665913ceb7deaf5378568bc6ee1b965bfd2f9d"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -274,17 +274,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "7692deb486f1",
-    "origin_sha": "7692deb486f1",
-    "gitlab_sha": "7692deb486f1",
+    "head_sha": "6c7df5acfcbd",
+    "origin_sha": "6c7df5acfcbd",
+    "gitlab_sha": "6c7df5acfcbd",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 46,
-    "governed_tables_converged": 46,
+    "governed_tables_total": 48,
+    "governed_tables_converged": 48,
     "dynamic_status_models_total": 35,
     "green_badges_total": 294,
     "adverse_alerts_total": 0,
@@ -334,7 +334,9 @@
       "vendor_assessment_questions": 4,
       "vendor_assessments": 5,
       "vendor_assessment_feedbacks": 20,
-      "awareness_program_questionnaires": 3
+      "awareness_program_questionnaires": 3,
+      "saved_filters": 776,
+      "visualisation_settings": 75
     },
     "available": true
   }
