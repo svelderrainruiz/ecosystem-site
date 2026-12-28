@@ -87,7 +87,7 @@ try {
     }
   });
   await page.addInitScript(() => localStorage.setItem('starlight-theme', 'light'));
-  await page.goto(url, { waitUntil: 'networkidle' });
+  await page.goto(url, { waitUntil: "load" });
   await page.evaluate(async () => {
     document.querySelectorAll('img[loading="lazy"]').forEach((image) => image.setAttribute('loading', 'eager'));
     for (let y = 0; y < document.body.scrollHeight; y += 600) {
