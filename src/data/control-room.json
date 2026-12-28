@@ -1,15 +1,14 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T15:05:26Z",
+  "generated_at": "2026-12-28T15:28:24Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "e4bb005d8c3434831ff26acfc3ad4a85f8189711932211509e10fa0fdedee6dc",
+  "snapshot_sha256": "1346e18ab04a11731c3a28c79cdec71094e8bddc37467e55ab365ca436ae6e93",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
-    "violations_total": 128,
+    "violations_total": 125,
     "violations_by_policy": {
-      "req-not-implemented": 125,
-      "require-companion-wiki": 3
+      "req-not-implemented": 125
     },
     "automation_cves": {
       "critical": 0,
@@ -223,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 25.746,
+    "age_hours": 26.129,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -252,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 50,
-    "latest_id": "D-2026-12-28-19",
-    "latest_at": "2026-12-28T16:04:00+01:00",
-    "ledger_sha256": "93dc63fb87ed544ba166d71ad2665913ceb7deaf5378568bc6ee1b965bfd2f9d"
+    "total": 51,
+    "latest_id": "D-2026-12-28-20",
+    "latest_at": "2026-12-28T16:30:00+01:00",
+    "ledger_sha256": "0d3337fd15c9a3470e70567ca00d6c5e4bd6f5a56d19b1047f075526bd493acb"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -274,9 +273,9 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "6c7df5acfcbd",
-    "origin_sha": "6c7df5acfcbd",
-    "gitlab_sha": "6c7df5acfcbd",
+    "head_sha": "b0a1a7955cab",
+    "origin_sha": "b0a1a7955cab",
+    "gitlab_sha": "b0a1a7955cab",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
