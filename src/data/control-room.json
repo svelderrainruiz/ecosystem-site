@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T17:26:35Z",
+  "generated_at": "2026-12-28T17:50:47Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "1194d067de7191a2a3e4dc9ada555f42ba4793c316ac410292842b6a750afc0c",
+  "snapshot_sha256": "3be9cebbec4552bd49ac1baee54551a8a835f7ab465029b8e27701ae17149434",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 28.099,
+    "age_hours": 28.502,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 55,
-    "latest_id": "D-2026-12-28-24",
-    "latest_at": "2026-12-28T18:28:00+01:00",
-    "ledger_sha256": "2cb28cf75957b0539c9b85665972e0a75f007aa6898bc215dc84dc8b1492a619"
+    "total": 56,
+    "latest_id": "D-2026-12-28-25",
+    "latest_at": "2026-12-28T18:52:00+01:00",
+    "ledger_sha256": "e3ed342e148b035ac452cf428cc998623f37d524d1ab43283f932cb1befd33a1"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "1018b19868bf",
-    "origin_sha": "1018b19868bf",
-    "gitlab_sha": "1018b19868bf",
+    "head_sha": "eb70591b4f33",
+    "origin_sha": "eb70591b4f33",
+    "gitlab_sha": "eb70591b4f33",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 52,
-    "governed_tables_converged": 52,
+    "governed_tables_total": 54,
+    "governed_tables_converged": 54,
     "dynamic_status_models_total": 35,
     "green_badges_total": 294,
     "adverse_alerts_total": 0,
@@ -339,7 +339,9 @@
       "saved_filters": 776,
       "visualisation_settings": 75,
       "user_field_bindings": 2350,
-      "governance_tags": 370
+      "governance_tags": 370,
+      "audit_comments": 27,
+      "jurisdiction_countries": 10
     },
     "open_future_horizons": 127,
     "overdue_horizons": 0,
