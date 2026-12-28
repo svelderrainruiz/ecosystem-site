@@ -1,20 +1,32 @@
 {
-  "generated_at": "2026-12-26T03:28:06Z",
+  "schema_version": "ecosystem-ops/eramba-control-room@1",
+  "generated_at": "2026-12-28T08:19:12Z",
+  "target_instance": "local_instance",
+  "snapshot_sha256": "9e1b42510c2b49912d4f41efc2cf9dff6355c307c6bb6e5f998011840e3a385a",
   "dependency_track": {
-    "projects_total": 177,
-    "automation_projects": 49,
-    "violations_total": 117,
+    "projects_total": 180,
+    "automation_projects": 50,
+    "violations_total": 134,
     "violations_by_policy": {
-      "ecosystem-boundary-only": 3,
-      "req-not-implemented": 102,
-      "require-companion-wiki": 12
+      "req-not-implemented": 125,
+      "require-companion-wiki": 9
     },
     "automation_cves": {
-      "critical": 23,
-      "high": 395,
-      "medium": 107,
-      "low": 4,
-      "total": 529
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0
+    },
+    "cve_triage": {
+      "present": true,
+      "active_critical_cves": 0,
+      "active_critical_attributions": 0,
+      "escalate_count": 0,
+      "accept_30d_count": 0,
+      "escalate_cve_ids": [],
+      "escalate_projects_count": 0,
+      "ungoverned_active_cves": []
     }
   },
   "training_schema": {
@@ -31,6 +43,241 @@
     "repo": "github.com/svelderrainruiz/ecosystem-ops.wiki",
     "head_sha": "8a6480f92085",
     "published_entries": 0,
+    "wiki_pages_total": 12,
+    "content_pages_total": 11,
     "publish_gate_open": true
+  },
+  "fleet": {
+    "machines": [
+      {
+        "machine_id": "older Lenovo",
+        "card": "older-lenovo.json",
+        "recorded_host": "desktop-6q81h4o",
+        "measured_at": "2026-12-24T13:22:50.0529750+01:00",
+        "function": "processor qualification workers",
+        "state": "up",
+        "verdict": "OK",
+        "asset_id": "eco-asset:hw:lenovo-thinkpad-p50",
+        "eramba_name": "Lenovo ThinkPad P50 (desktop-6q81h4o)",
+        "vendor": "LENOVO",
+        "model": "20ENA00PLM",
+        "sku": "20ENA00PLM",
+        "os_name": "Microsoft Windows 10 Pro",
+        "cpu_name": "Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz",
+        "cores": 4,
+        "logical_processors": 8,
+        "memory_gib": 15.4,
+        "governance_grants": [
+          "G48",
+          "G52",
+          "ADR-016",
+          "ADR-017",
+          "ADR-018"
+        ],
+        "attestation": {
+          "file": "older-lenovo.json",
+          "schema_version": "ecosystem-ops/clean-room-attestation@1",
+          "measured_at": "2026-12-26T22:45:17Z",
+          "attestation_sha256": "69dc64eceaa1c9e3a4fc5175867124b7e14623c8abe796737fba060186be2294",
+          "computer_name": "desktop-6q81h4o",
+          "gitlab_system_ids": [
+            "s_0490a0703a1c"
+          ],
+          "is_virtual_guest": false,
+          "host_share_free": true,
+          "vipm_precedence_ok": false,
+          "vipm_shadowed_26_3_2": false,
+          "vipm_normalized_version": "26.1.0.0",
+          "vipm_raw_version": "vipm 2026.1.0",
+          "vipm_sha256": "0c0eb12f6f1a25b760466942c4d3405c3cc7b92a984a528f1e36daf7c6d46e1f",
+          "g52_vm_present": true,
+          "g52_running_vms": 0,
+          "verdict": "WARN"
+        }
+      },
+      {
+        "machine_id": "Lenovo P16",
+        "card": "sergio-thinkpad-p16-gen-3.json",
+        "recorded_host": "sergio-thinkpad-p16-gen-3",
+        "measured_at": "2026-12-22T09:35:47+01:00",
+        "function": "judge and Linux governance stack",
+        "state": "up",
+        "verdict": "OK",
+        "asset_id": "eco-asset:hw:lenovo-thinkpad-p16-gen3",
+        "eramba_name": "Lenovo ThinkPad P16 Gen 3 (sergio-thinkpad-p16-gen-3)",
+        "vendor": "LENOVO",
+        "model": "ThinkPad P16 Gen 3",
+        "sku": "LENOVO_MT_21RQ_BU_Think_FM_ThinkPad P16 Gen 3",
+        "os_name": "Ubuntu 26.04.1 LTS",
+        "cpu_name": "Intel(R) Core(TM) Ultra 9 275HX",
+        "cores": 24,
+        "logical_processors": 24,
+        "memory_gib": 61.0,
+        "governance_grants": [
+          "G48",
+          "ADR-013",
+          "ADR-014",
+          "ADR-015",
+          "ADR-016",
+          "ADR-017",
+          "ADR-018"
+        ]
+      },
+      {
+        "machine_id": "this machine",
+        "card": "vitlt-sergio.json",
+        "recorded_host": "vitlt-sergio",
+        "measured_at": "2026-12-22T09:35:39+01:00",
+        "function": "lead session and local model",
+        "state": "up",
+        "verdict": "OK",
+        "asset_id": "eco-asset:hw:dell-pro-max-16-mc16250",
+        "eramba_name": "Dell Pro Max 16 MC16250 (vitlt-sergio)",
+        "vendor": "Dell Inc.",
+        "model": "Dell Pro Max Laptops",
+        "sku": "0CF1",
+        "os_name": "Windows-11-10.0.26300-SP0",
+        "cpu_name": "Intel(R) Core(TM) Ultra 7 255H",
+        "cores": 16,
+        "logical_processors": 16,
+        "memory_gib": 31.5,
+        "governance_grants": [
+          "G31",
+          "G48",
+          "ADR-016",
+          "ADR-017",
+          "ADR-018"
+        ],
+        "attestation": {
+          "file": "vitlt-sergio.json",
+          "schema_version": "ecosystem-ops/clean-room-attestation@1",
+          "measured_at": "2026-12-27T06:02:00Z",
+          "attestation_sha256": "aa7e812f80dbffcdf0705a4dc04bee62ebf7723873f7d1d99612b79facdb141c",
+          "computer_name": "wei04-devenv",
+          "gitlab_system_ids": [
+            "s_e2e0cc509f39"
+          ],
+          "is_virtual_guest": true,
+          "host_share_free": true,
+          "vipm_precedence_ok": true,
+          "vipm_shadowed_26_3_2": false,
+          "vipm_normalized_version": "26.3.2.0",
+          "vipm_raw_version": "vipm 26.3.2",
+          "vipm_sha256": "3e4f6e643918a82494fbbef83a81c2bdae63c29c102909761f4be8a7abd0fcfe",
+          "g52_vm_present": false,
+          "g52_running_vms": null,
+          "verdict": "OK"
+        }
+      }
+    ],
+    "attestations_summary": {
+      "attested_machines": 2,
+      "vipm_ready_machines": 1,
+      "clean_machines": 1
+    },
+    "removable_storage": {
+      "drives_total": 2,
+      "drives_attached": 2,
+      "subassets_total": 52,
+      "vagrant_appliances_total": 17,
+      "lba_training_runs_total": 35,
+      "hygiene_warnings_total": 0,
+      "media": [
+        {
+          "receipt_file": "sabrent-dd564198838a5.json",
+          "asset_id": "eco-asset:usb:sabrent-dd564198838a5",
+          "name": "SABRENT External USB SSD (DD564198838A5)",
+          "serial_short": "DD564198838A5",
+          "ptuuid": "bef61f6e-5ae9-4395-998a-f13ecc8b806a",
+          "attestation_sha256": "be26e6cccb7ffb2dd1d846b5190de6898ce72b1151aa20810a9e85f737e6a597",
+          "measured_at": "2026-12-27T17:00:34Z",
+          "attachment_state": "attached",
+          "ptuuid_verified": true,
+          "partition_count": 2,
+          "subasset_count": 5,
+          "partition_drift": [],
+          "hygiene_warnings": [],
+          "verdict": "OK"
+        },
+        {
+          "receipt_file": "seagate-laptopcommander-na9fgy0h.json",
+          "asset_id": "eco-asset:usb:seagate-laptopcommander-na9fgy0h",
+          "name": "Seagate BUP BK 3.6TB USB HDD - laptopcommander (NA9FGY0H)",
+          "serial_short": "NA9FGY0H",
+          "ptuuid": "e6a0843c-c075-4509-afa8-9af2c769ad1f",
+          "attestation_sha256": "e897122e6333e89aa35e916b8693c148017ce60c0cfb6f546ad8f028541c9557",
+          "measured_at": "2026-12-27T17:00:34Z",
+          "attachment_state": "attached",
+          "ptuuid_verified": true,
+          "partition_count": 1,
+          "subasset_count": 29,
+          "partition_drift": [],
+          "hygiene_warnings": [],
+          "verdict": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "verdict": "OK"
+  },
+  "quota": {
+    "mode": "free-only",
+    "written_at": "2026-12-27T13:20:39+00:00",
+    "age_hours": 18.976,
+    "max_age_hours": 36,
+    "stale": false,
+    "verdict": "OK"
+  },
+  "requirements_queue": {
+    "present": true,
+    "counts": {
+      "pending": 192,
+      "working": 0,
+      "done": 1,
+      "failed": 0
+    },
+    "by_state": {
+      "pending": 192,
+      "working": 0,
+      "done": 1,
+      "failed": 0
+    },
+    "raw_events_total": 197,
+    "total_items": 193,
+    "failed_items": [],
+    "overdue_working": 0,
+    "overdue_working_30m": 0,
+    "sla_minutes": 30.0,
+    "ledger_sha256": "143cc1b8be69eb2ef18044a21425a9cfb8156a7544796fc692b012858ba67763",
+    "verdict": "OK"
+  },
+  "decisions": {
+    "total": 37,
+    "latest_id": "D-2026-12-28-6",
+    "latest_at": "2026-12-28T09:10:00+01:00",
+    "ledger_sha256": "bec17ecd9d709495bd824cc963b7d96fcf5ca03b00750eed90dc7bcbc52c72ff"
+  },
+  "governance": {
+    "matrix_name": "erambaMultiply",
+    "raw_waiver_events_total": 2,
+    "unique_waivers_total": 1,
+    "active_waivers": 0,
+    "revoked_waivers": 1,
+    "expired_waivers": 0,
+    "waiver_ledger_sha256": "c27a5f687c2464c3af1ae7fe24123efe3c0f01893d7b4192e8f5078b352b6d0c",
+    "grant_ledger_sha256": "7245421bb150617963e71fd9efc16c7948e37a895c94d3bc7c2fddcb7e8fc5c5",
+    "standing_grants": {
+      "G31": true,
+      "G48": true,
+      "G52": true
+    },
+    "verdict": "OK"
+  },
+  "federation": {
+    "head_sha": "c0897ad5d9e3",
+    "origin_sha": "c0897ad5d9e3",
+    "gitlab_sha": "c0897ad5d9e3",
+    "remotes_in_parity": true,
+    "verdict": "OK"
   }
 }
