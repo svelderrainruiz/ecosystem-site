@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T10:55:27Z",
+  "generated_at": "2026-12-28T11:19:37Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "6afa99e2bd4dd98b4cb2c70e6c17f6c18fc1bad7daa85b8e88702af449eabbe4",
+  "snapshot_sha256": "9a08dcf7eb03f8d423e752f96246536b733387633347581ab305cc1436329fc9",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -223,7 +223,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 21.58,
+    "age_hours": 21.983,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -252,10 +252,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 45,
-    "latest_id": "D-2026-12-28-14",
-    "latest_at": "2026-12-28T11:50:00+01:00",
-    "ledger_sha256": "60a72ec36569399ee4ee1ba2247258e28af1939a49bbc84d500495e13e61d98b"
+    "total": 46,
+    "latest_id": "D-2026-12-28-15",
+    "latest_at": "2026-12-28T12:18:00+01:00",
+    "ledger_sha256": "720683e4a4f5aef291086f4a619ca3a6119bd16b970cfc3a97fa96eadb2080b0"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -274,9 +274,9 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "e89730d3fe64",
-    "origin_sha": "e89730d3fe64",
-    "gitlab_sha": "e89730d3fe64",
+    "head_sha": "89b2a1d8b4fe",
+    "origin_sha": "89b2a1d8b4fe",
+    "gitlab_sha": "89b2a1d8b4fe",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
