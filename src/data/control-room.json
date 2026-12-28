@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T18:41:34Z",
+  "generated_at": "2026-12-28T19:38:44Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "3da7df64606694d75aa7a15656e6942296af8b7a11525445424a14fee3cdd0db",
+  "snapshot_sha256": "21f16751772731d3c9db4b023f8e21ff3f95b69f66171711d47ede78f9118fdf",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 29.349,
+    "age_hours": 30.301,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 58,
-    "latest_id": "D-2026-12-28-27",
-    "latest_at": "2026-12-28T19:45:00+01:00",
-    "ledger_sha256": "346ee3e07ae48816d549884e47b7f44907b2ce61200925e7ff177b423c3540cc"
+    "total": 60,
+    "latest_id": "D-2026-12-28-29",
+    "latest_at": "2026-12-28T20:24:00+01:00",
+    "ledger_sha256": "0023d26d675c0b00b7a86226f0f20d71e9b35d1e2837c5a168a85ca1245b3481"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,19 +273,19 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "8327581d69ee",
-    "origin_sha": "8327581d69ee",
-    "gitlab_sha": "8327581d69ee",
+    "head_sha": "4f0a598846fa",
+    "origin_sha": "4f0a598846fa",
+    "gitlab_sha": "4f0a598846fa",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 56,
-    "governed_tables_converged": 56,
+    "governed_tables_total": 66,
+    "governed_tables_converged": 66,
     "dynamic_status_models_total": 35,
-    "green_badges_total": 294,
+    "green_badges_total": 399,
     "adverse_alerts_total": 0,
     "modules": {
       "team_roles": 4,
@@ -343,7 +343,17 @@
       "audit_comments": 27,
       "jurisdiction_countries": 80,
       "evidence_attachments": 31,
-      "gdpr_third_party_countries": 5
+      "gdpr_third_party_countries": 70,
+      "data_asset_gdpr": 70,
+      "data_asset_gdpr_lawful_bases": 70,
+      "data_asset_gdpr_data_types": 70,
+      "data_asset_gdpr_collection_methods": 70,
+      "data_asset_gdpr_archiving_drivers": 70,
+      "data_asset_settings": 35,
+      "data_asset_settings_users": 35,
+      "data_asset_settings_third_parties": 35,
+      "data_assets_projects": 70,
+      "data_assets_vendor_assessments": 70
     },
     "open_future_horizons": 127,
     "overdue_horizons": 0,
