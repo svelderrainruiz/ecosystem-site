@@ -26,6 +26,17 @@ const ws = snap?.wiki_sync ?? {
   published_entries: 0,
   publish_gate_open: false,
 };
+const ec = snap?.eramba_capabilities ?? {
+  available: false,
+  eramba_version: '3.31.0',
+  governed_tables_converged: 0,
+  governed_tables_total: 0,
+  green_badges_total: 0,
+  adverse_alerts_total: 0,
+  open_future_horizons: 0,
+  overdue_horizons: 0,
+  modules: {},
+};
 ---
 
 <section class="control-room-panel" aria-label="Ecosystem Control Room">
@@ -46,7 +57,17 @@ const ws = snap?.wiki_sync ?? {
     </article>
 
     <article>
-      <h3>Training Gate (Postgres)</h3>
+      <h3>Eramba GRC (v{ec.eramba_version ?? '3.31.0'})</h3>
+      <ul>
+        <li>Converged modules: <strong>{ec.governed_tables_converged}</strong> / {ec.governed_tables_total}</li>
+        <li>Dynamic badges: <strong>{ec.green_badges_total}</strong> green · <strong>{ec.adverse_alerts_total}</strong> adverse</li>
+        <li>Compliance RTM items: <strong>{ec.modules?.compliance_items ?? 0}</strong></li>
+        <li>Review horizons: <strong>{ec.open_future_horizons ?? 0}</strong> open · <strong>{ec.overdue_horizons ?? 0}</strong> overdue</li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Training Gate</h3>
       <ul>
         <li>Runs: <strong>{tr.runs_total}</strong> · Items: <strong>{tr.dataset_items_total}</strong></li>
         <li>Passed evals: <strong>{tr.evaluations_passed}</strong> / {tr.evaluations_total}</li>
