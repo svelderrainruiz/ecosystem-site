@@ -25,5 +25,8 @@
   "devDependencies": {
     "pdfjs-dist": "6.5.438",
     "playwright": "1.61.1"
+  },
+  "overrides": {
+    "undici": ">=8.14.1"
   }
 }
