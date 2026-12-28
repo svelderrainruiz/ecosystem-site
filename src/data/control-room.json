@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T11:44:52Z",
+  "generated_at": "2026-12-28T12:03:48Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "f252d5bf7d8479662c71e20a9ce00e1e4544ddae73976eebaacae282a2aa927b",
+  "snapshot_sha256": "ff284117b3f17eeb812c019f51e9e969fe63e91941f4634849641e271f6788e8",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -223,7 +223,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 22.404,
+    "age_hours": 22.719,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -252,10 +252,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 47,
-    "latest_id": "D-2026-12-28-16",
-    "latest_at": "2026-12-28T12:44:00+01:00",
-    "ledger_sha256": "2ca604e1bf43e4a27d1be99aa8f5fb0e8a82095ab2bcc58fe51b62b3faafc591"
+    "total": 48,
+    "latest_id": "D-2026-12-28-17",
+    "latest_at": "2026-12-28T13:02:00+01:00",
+    "ledger_sha256": "9d878ce0711a09fa5325d861a5c58d09af908a2027e9fb2eb65c8c5847b34193"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -274,17 +274,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "41e8f79b028a",
-    "origin_sha": "41e8f79b028a",
-    "gitlab_sha": "41e8f79b028a",
+    "head_sha": "23c52f785252",
+    "origin_sha": "23c52f785252",
+    "gitlab_sha": "23c52f785252",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 41,
-    "governed_tables_converged": 41,
+    "governed_tables_total": 46,
+    "governed_tables_converged": 46,
     "dynamic_status_models_total": 35,
     "green_badges_total": 294,
     "adverse_alerts_total": 0,
@@ -329,7 +329,12 @@
       "security_incidents": 1,
       "dashboard_kpis": 10,
       "compliance_audits": 5,
-      "dashboard_calendar_events": 81
+      "dashboard_calendar_events": 81,
+      "vendor_assessment_questionnaires": 1,
+      "vendor_assessment_questions": 4,
+      "vendor_assessments": 5,
+      "vendor_assessment_feedbacks": 20,
+      "awareness_program_questionnaires": 3
     },
     "available": true
   }
