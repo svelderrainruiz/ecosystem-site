@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T08:19:12Z",
+  "generated_at": "2026-12-28T10:55:27Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "9e1b42510c2b49912d4f41efc2cf9dff6355c307c6bb6e5f998011840e3a385a",
+  "snapshot_sha256": "6afa99e2bd4dd98b4cb2c70e6c17f6c18fc1bad7daa85b8e88702af449eabbe4",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -223,7 +223,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 18.976,
+    "age_hours": 21.58,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -252,10 +252,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 37,
-    "latest_id": "D-2026-12-28-6",
-    "latest_at": "2026-12-28T09:10:00+01:00",
-    "ledger_sha256": "bec17ecd9d709495bd824cc963b7d96fcf5ca03b00750eed90dc7bcbc52c72ff"
+    "total": 45,
+    "latest_id": "D-2026-12-28-14",
+    "latest_at": "2026-12-28T11:50:00+01:00",
+    "ledger_sha256": "60a72ec36569399ee4ee1ba2247258e28af1939a49bbc84d500495e13e61d98b"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -274,10 +274,61 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "c0897ad5d9e3",
-    "origin_sha": "c0897ad5d9e3",
-    "gitlab_sha": "c0897ad5d9e3",
+    "head_sha": "e89730d3fe64",
+    "origin_sha": "e89730d3fe64",
+    "gitlab_sha": "e89730d3fe64",
     "remotes_in_parity": true,
     "verdict": "OK"
+  },
+  "eramba_capabilities": {
+    "schema": "ecosystem-ops/eramba-capabilities@1",
+    "eramba_version": "3.31.0",
+    "governed_tables_total": 39,
+    "governed_tables_converged": 39,
+    "dynamic_status_models_total": 35,
+    "green_badges_total": 294,
+    "adverse_alerts_total": 0,
+    "modules": {
+      "team_roles": 4,
+      "leadership_scopes": 1,
+      "program_scopes": 3,
+      "program_issues": 4,
+      "goals": 4,
+      "goal_audits": 8,
+      "business_units": 1,
+      "processes": 5,
+      "legals": 4,
+      "assets": 60,
+      "data_asset_instances": 35,
+      "data_assets": 70,
+      "standing_risks": 1,
+      "risk_exceptions": 0,
+      "third_parties": 5,
+      "third_party_risks": 5,
+      "service_contracts": 5,
+      "business_continuities": 2,
+      "business_continuity_plans": 2,
+      "business_continuity_tasks": 6,
+      "business_continuity_plan_audits": 4,
+      "polymorphic_reviews": 141,
+      "security_policies": 3,
+      "security_services": 10,
+      "security_service_audits": 10,
+      "security_service_maintenances": 20,
+      "compliance_packages": 6,
+      "compliance_items": 709,
+      "compliance_findings": 6,
+      "compliance_exceptions": 4,
+      "projects": 6,
+      "project_achievements": 12,
+      "project_expenses": 6,
+      "account_review_feeds": 3,
+      "account_reviews": 3,
+      "awareness_programs": 3,
+      "security_incident_stages": 4,
+      "security_incidents": 1,
+      "dashboard_kpis": 10
+    },
+    "available": true
   }
 }
