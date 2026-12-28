@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T17:50:47Z",
+  "generated_at": "2026-12-28T18:15:41Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "3be9cebbec4552bd49ac1baee54551a8a835f7ab465029b8e27701ae17149434",
+  "snapshot_sha256": "e8a4a03f08eee4664f698d33bf37a983aec63961adc62fcaa4561e05a00c2867",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 28.502,
+    "age_hours": 28.917,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 56,
-    "latest_id": "D-2026-12-28-25",
-    "latest_at": "2026-12-28T18:52:00+01:00",
-    "ledger_sha256": "e3ed342e148b035ac452cf428cc998623f37d524d1ab43283f932cb1befd33a1"
+    "total": 57,
+    "latest_id": "D-2026-12-28-26",
+    "latest_at": "2026-12-28T19:16:00+01:00",
+    "ledger_sha256": "c3a47b2331bb99bee6aaefccc3b016973f61b780bd4d731e9264c4e63fa57049"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "eb70591b4f33",
-    "origin_sha": "eb70591b4f33",
-    "gitlab_sha": "eb70591b4f33",
+    "head_sha": "7e13cc4037fb",
+    "origin_sha": "7e13cc4037fb",
+    "gitlab_sha": "7e13cc4037fb",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 54,
-    "governed_tables_converged": 54,
+    "governed_tables_total": 55,
+    "governed_tables_converged": 55,
     "dynamic_status_models_total": 35,
     "green_badges_total": 294,
     "adverse_alerts_total": 0,
@@ -341,7 +341,8 @@
       "user_field_bindings": 2350,
       "governance_tags": 370,
       "audit_comments": 27,
-      "jurisdiction_countries": 10
+      "jurisdiction_countries": 10,
+      "evidence_attachments": 31
     },
     "open_future_horizons": 127,
     "overdue_horizons": 0,
