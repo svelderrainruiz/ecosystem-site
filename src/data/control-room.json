@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T08:02:34Z",
+  "generated_at": "2026-12-29T08:26:08Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "fdc67683bc74aeca39860eafd84636f9c5311b2abbeebd36cd348a0694c90ebe",
+  "snapshot_sha256": "ae668b6819b597b4fd5f2ced61e5a0a67fc5756bb564329fc9b827b15db89f45",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -221,8 +221,8 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-29T07:22:30+00:00",
-    "age_hours": 0.668,
+    "written_at": "2026-12-29T08:24:17+00:00",
+    "age_hours": 0.031,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 68,
-    "latest_id": "D-2026-12-29-05",
-    "latest_at": "2026-12-29T09:02:00+01:00",
-    "ledger_sha256": "9cc23151c62c1743373f802cc15893c7b0a0dccf71ce554e03207124b2835ba2"
+    "total": 69,
+    "latest_id": "D-2026-12-29-06",
+    "latest_at": "2026-12-29T09:28:00+01:00",
+    "ledger_sha256": "bdb7b4929054d3ed9db569df47de79aaeeda39272d7550bd4caa94ff5c89dee7"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "c41f63a37c05",
-    "origin_sha": "c41f63a37c05",
-    "gitlab_sha": "c41f63a37c05",
+    "head_sha": "9fb6b8c4a530",
+    "origin_sha": "9fb6b8c4a530",
+    "gitlab_sha": "9fb6b8c4a530",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 118,
-    "governed_tables_converged": 118,
+    "governed_tables_total": 126,
+    "governed_tables_converged": 126,
     "dynamic_status_models_total": 35,
     "green_badges_total": 415,
     "adverse_alerts_total": 0,
@@ -405,7 +405,15 @@
       "compliance_finding_classifications": 3,
       "custom_forms": 3,
       "custom_fields": 3,
-      "custom_field_values": 3
+      "custom_field_values": 3,
+      "custom_field_options": 3,
+      "custom_roles_roles": 2,
+      "custom_roles_role_groups": 2,
+      "custom_roles_role_users": 2,
+      "issues": 2,
+      "compliance_exceptions_compliance_findings": 4,
+      "account_review_findings": 2,
+      "account_review_findings_feedbacks": 2
     },
     "open_future_horizons": 143,
     "overdue_horizons": 0,
