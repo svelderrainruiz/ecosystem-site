@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T07:27:17Z",
+  "generated_at": "2026-12-29T08:02:34Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "d16bff2016230baf3d33d44ecf1f5f762d38f79d429f41c9779a32f67700e6be",
+  "snapshot_sha256": "fdc67683bc74aeca39860eafd84636f9c5311b2abbeebd36cd348a0694c90ebe",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-29T07:22:30+00:00",
-    "age_hours": 0.08,
+    "age_hours": 0.668,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 67,
-    "latest_id": "D-2026-12-29-04",
-    "latest_at": "2026-12-29T08:25:00+01:00",
-    "ledger_sha256": "9b3d16c2727132d27a54e23354cea4d21f7808fdb97244c0001d39bf6a77b82c"
+    "total": 68,
+    "latest_id": "D-2026-12-29-05",
+    "latest_at": "2026-12-29T09:02:00+01:00",
+    "ledger_sha256": "9cc23151c62c1743373f802cc15893c7b0a0dccf71ce554e03207124b2835ba2"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "04544fb1608e",
-    "origin_sha": "04544fb1608e",
-    "gitlab_sha": "04544fb1608e",
+    "head_sha": "c41f63a37c05",
+    "origin_sha": "c41f63a37c05",
+    "gitlab_sha": "c41f63a37c05",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 110,
-    "governed_tables_converged": 110,
+    "governed_tables_total": 118,
+    "governed_tables_converged": 118,
     "dynamic_status_models_total": 35,
     "green_badges_total": 415,
     "adverse_alerts_total": 0,
@@ -330,7 +330,7 @@
       "dashboard_kpi_logs": 10,
       "dashboard_kpi_value_logs": 10,
       "compliance_audits": 5,
-      "dashboard_calendar_events": 82,
+      "dashboard_calendar_events": 81,
       "vendor_assessment_questionnaires": 1,
       "vendor_assessment_questions": 4,
       "vendor_assessments": 5,
@@ -397,11 +397,19 @@
       "mapping_relations": 3,
       "log_security_policies": 3,
       "audits": 252,
-      "audit_deltas": 434
+      "audit_deltas": 434,
+      "business_continuity_plan_audit_improvements": 4,
+      "business_continuity_plan_audit_improvements_projects": 4,
+      "goal_audit_improvements": 4,
+      "goal_audit_improvements_projects": 4,
+      "compliance_finding_classifications": 3,
+      "custom_forms": 3,
+      "custom_fields": 3,
+      "custom_field_values": 3
     },
-    "open_future_horizons": 142,
+    "open_future_horizons": 143,
     "overdue_horizons": 0,
-    "nearest_open_horizon": "2026-12-29",
+    "nearest_open_horizon": "2027-03-26",
     "available": true
   }
 }
