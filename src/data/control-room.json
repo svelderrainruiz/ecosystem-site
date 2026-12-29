@@ -1,6 +1,6 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T10:42:12Z",
+  "generated_at": "2026-12-29T11:03:48Z",
   "target_instance": "local_instance",
   "snapshot_sha256": "7fc256cea5fe4aaeb009aac153df9ef2cbaabcda8aa6e80105f0dc024425cbc9",
   "dependency_track": {
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-29T10:21:08+00:00",
-    "age_hours": 0.351,
+    "age_hours": 0.711,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -282,8 +282,8 @@
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 176,
-    "governed_tables_converged": 176,
+    "governed_tables_total": 184,
+    "governed_tables_converged": 184,
     "dynamic_status_models_total": 35,
     "green_badges_total": 434,
     "adverse_alerts_total": 0,
@@ -463,7 +463,15 @@
       "user_templates": 2,
       "user_templates_groups": 2,
       "vendor_assessment_files": 5,
-      "dashboard_logs": 3
+      "dashboard_logs": 3,
+      "custom_validator_fields": 3,
+      "security_service_issues_security_services": 2,
+      "vendor_assessment_findings": 2,
+      "vendor_assessment_findings_questions": 2,
+      "suggestion_settings": 1,
+      "suggestions": 2,
+      "system_records": 2,
+      "news": 2
     },
     "open_future_horizons": 143,
     "overdue_horizons": 0,
