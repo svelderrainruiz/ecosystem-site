@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T08:49:24Z",
+  "generated_at": "2026-12-29T09:21:08Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "aa0b96fb1ed24825cc88b2730f64526956ce22d9cb78a461b46558b7e6ca85cd",
+  "snapshot_sha256": "b97742300d919ac00a87fda08cd086c3472d3d41c69a8b5ff07d1623d5ebf7b7",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-29T08:24:17+00:00",
-    "age_hours": 0.419,
+    "age_hours": 0.948,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 70,
-    "latest_id": "D-2026-12-29-07",
-    "latest_at": "2026-12-29T09:50:00+01:00",
-    "ledger_sha256": "e1e5a8dabc35161f16162d346da56cdf6d9879154f62e207d9d26f098596ef68"
+    "total": 71,
+    "latest_id": "D-2026-12-29-08",
+    "latest_at": "2026-12-29T10:15:00+01:00",
+    "ledger_sha256": "ca3f8c0224490a00548ed9d2b8bd33ef11b4664fccfcebe5b37dde7910c1e909"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,19 +273,19 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "af8adf4147ed",
-    "origin_sha": "af8adf4147ed",
-    "gitlab_sha": "af8adf4147ed",
+    "head_sha": "2a89af4a5e6e",
+    "origin_sha": "2a89af4a5e6e",
+    "gitlab_sha": "2a89af4a5e6e",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 136,
-    "governed_tables_converged": 136,
+    "governed_tables_total": 146,
+    "governed_tables_converged": 146,
     "dynamic_status_models_total": 35,
-    "green_badges_total": 415,
+    "green_badges_total": 428,
     "adverse_alerts_total": 0,
     "modules": {
       "team_roles": 4,
@@ -423,7 +423,17 @@
       "projects_security_services": 6,
       "projects_risks": 6,
       "risks_threats": 3,
-      "risks_vulnerabilities": 3
+      "risks_vulnerabilities": 3,
+      "security_service_classifications": 5,
+      "security_service_audit_dates": 10,
+      "security_service_audit_improvements": 5,
+      "projects_security_service_audit_improvements": 5,
+      "security_incidents_security_services": 3,
+      "security_incidents_third_parties": 2,
+      "security_policies_related": 3,
+      "third_party_risks_threats": 5,
+      "third_party_risks_vulnerabilities": 5,
+      "project_overtime_graphs": 6
     },
     "open_future_horizons": 143,
     "overdue_horizons": 0,
