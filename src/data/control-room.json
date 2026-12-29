@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T08:26:08Z",
+  "generated_at": "2026-12-29T08:49:24Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "ae668b6819b597b4fd5f2ced61e5a0a67fc5756bb564329fc9b827b15db89f45",
+  "snapshot_sha256": "aa0b96fb1ed24825cc88b2730f64526956ce22d9cb78a461b46558b7e6ca85cd",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,7 +222,7 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-29T08:24:17+00:00",
-    "age_hours": 0.031,
+    "age_hours": 0.419,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 69,
-    "latest_id": "D-2026-12-29-06",
-    "latest_at": "2026-12-29T09:28:00+01:00",
-    "ledger_sha256": "bdb7b4929054d3ed9db569df47de79aaeeda39272d7550bd4caa94ff5c89dee7"
+    "total": 70,
+    "latest_id": "D-2026-12-29-07",
+    "latest_at": "2026-12-29T09:50:00+01:00",
+    "ledger_sha256": "e1e5a8dabc35161f16162d346da56cdf6d9879154f62e207d9d26f098596ef68"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "9fb6b8c4a530",
-    "origin_sha": "9fb6b8c4a530",
-    "gitlab_sha": "9fb6b8c4a530",
+    "head_sha": "af8adf4147ed",
+    "origin_sha": "af8adf4147ed",
+    "gitlab_sha": "af8adf4147ed",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 126,
-    "governed_tables_converged": 126,
+    "governed_tables_total": 136,
+    "governed_tables_converged": 136,
     "dynamic_status_models_total": 35,
     "green_badges_total": 415,
     "adverse_alerts_total": 0,
@@ -413,7 +413,17 @@
       "issues": 2,
       "compliance_exceptions_compliance_findings": 4,
       "account_review_findings": 2,
-      "account_review_findings_feedbacks": 2
+      "account_review_findings_feedbacks": 2,
+      "sections": 3,
+      "policy_exception_classifications": 3,
+      "policy_exceptions_security_policies": 3,
+      "policy_exceptions_third_parties": 3,
+      "processes_third_parties": 5,
+      "projects_security_policies": 6,
+      "projects_security_services": 6,
+      "projects_risks": 6,
+      "risks_threats": 3,
+      "risks_vulnerabilities": 3
     },
     "open_future_horizons": 143,
     "overdue_horizons": 0,
