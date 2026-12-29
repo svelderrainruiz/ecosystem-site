@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T05:33:43Z",
+  "generated_at": "2026-12-29T06:08:31Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "7f6276a997a3adb2daa95e255d11fd250908b2f52582b4d1ac5a281007013f54",
+  "snapshot_sha256": "2312e3bbac68b77afc6e659e076ac93ce9fdc23b056be61d59eb9eaca18fd509",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -221,11 +221,11 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 40.218,
+    "written_at": "2026-12-29T05:59:58+00:00",
+    "age_hours": 0.143,
     "max_age_hours": 36,
-    "stale": true,
-    "verdict": "WARN"
+    "stale": false,
+    "verdict": "OK"
   },
   "requirements_queue": {
     "present": true,
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 64,
-    "latest_id": "D-2026-12-29-01",
-    "latest_at": "2026-12-29T06:34:00+01:00",
-    "ledger_sha256": "863c45ce66202098b3ebc535cae2321b183d5066c27b06f28ba122908f9261a8"
+    "total": 65,
+    "latest_id": "D-2026-12-29-02",
+    "latest_at": "2026-12-29T07:10:00+01:00",
+    "ledger_sha256": "cbb829fee0e731a4bf129f6b3397eb90cd8409a7ff956db0a5c701c0c0c66fef"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "89155b162058",
-    "origin_sha": "89155b162058",
-    "gitlab_sha": "89155b162058",
+    "head_sha": "3a12249efc8c",
+    "origin_sha": "3a12249efc8c",
+    "gitlab_sha": "3a12249efc8c",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 90,
-    "governed_tables_converged": 90,
+    "governed_tables_total": 100,
+    "governed_tables_converged": 100,
     "dynamic_status_models_total": 35,
     "green_badges_total": 415,
     "adverse_alerts_total": 0,
@@ -377,7 +377,17 @@
       "compliance_audit_feedbacks_compliance_audits": 5,
       "compliance_audit_auditee_feedbacks": 5,
       "compliance_audit_provided_feedbacks": 5,
-      "business_continuity_plan_audit_dates": 2
+      "business_continuity_plan_audit_dates": 2,
+      "compliance_package_regulators_legals": 4,
+      "awareness_program_recurrences": 3,
+      "awareness_program_recurrence_trainings": 3,
+      "awareness_program_recurrence_training_answers": 3,
+      "awareness_program_recurrence_training_attestations": 3,
+      "awareness_overtime_graphs": 3,
+      "compliance_audit_overtime_graphs": 5,
+      "dynamic_status_value_logs": 10,
+      "dashboard_kpi_attributes": 10,
+      "mcp_daily_usage_counters": 1
     },
     "open_future_horizons": 141,
     "overdue_horizons": 0,
