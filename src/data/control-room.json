@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T06:57:55Z",
+  "generated_at": "2026-12-29T07:27:17Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "495d1139024f79d7c636b99a7a0c2bd2994bf55f3b0c4e98c0b8f3b2b09ae555",
+  "snapshot_sha256": "d16bff2016230baf3d33d44ecf1f5f762d38f79d429f41c9779a32f67700e6be",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -221,8 +221,8 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-29T05:59:58+00:00",
-    "age_hours": 0.966,
+    "written_at": "2026-12-29T07:22:30+00:00",
+    "age_hours": 0.08,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 66,
-    "latest_id": "D-2026-12-29-03",
-    "latest_at": "2026-12-29T07:56:00+01:00",
-    "ledger_sha256": "5ce66a708232b6095b4b0984e9fd4d8cbacef17035635aa62eff4a4b859563e5"
+    "total": 67,
+    "latest_id": "D-2026-12-29-04",
+    "latest_at": "2026-12-29T08:25:00+01:00",
+    "ledger_sha256": "9b3d16c2727132d27a54e23354cea4d21f7808fdb97244c0001d39bf6a77b82c"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "67d99a03506c",
-    "origin_sha": "67d99a03506c",
-    "gitlab_sha": "67d99a03506c",
+    "head_sha": "04544fb1608e",
+    "origin_sha": "04544fb1608e",
+    "gitlab_sha": "04544fb1608e",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 108,
-    "governed_tables_converged": 108,
+    "governed_tables_total": 110,
+    "governed_tables_converged": 110,
     "dynamic_status_models_total": 35,
     "green_badges_total": 415,
     "adverse_alerts_total": 0,
@@ -330,7 +330,7 @@
       "dashboard_kpi_logs": 10,
       "dashboard_kpi_value_logs": 10,
       "compliance_audits": 5,
-      "dashboard_calendar_events": 81,
+      "dashboard_calendar_events": 82,
       "vendor_assessment_questionnaires": 1,
       "vendor_assessment_questions": 4,
       "vendor_assessments": 5,
@@ -395,7 +395,9 @@
       "custom_labels": 3,
       "filter_user_settings": 3,
       "mapping_relations": 3,
-      "log_security_policies": 3
+      "log_security_policies": 3,
+      "audits": 252,
+      "audit_deltas": 434
     },
     "open_future_horizons": 142,
     "overdue_horizons": 0,
