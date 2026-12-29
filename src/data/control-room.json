@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-28T20:43:11Z",
+  "generated_at": "2026-12-29T04:56:32Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "703953364feed61d3c729a7da299f0118043855702a4865243488854eefd1ab5",
+  "snapshot_sha256": "cf74b5bd0a676a86ed620c07bc7540ef6ae809cbaee7864e78d4e546a52bce0b",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -222,10 +222,10 @@
   "quota": {
     "mode": "free-only",
     "written_at": "2026-12-27T13:20:39+00:00",
-    "age_hours": 31.376,
+    "age_hours": 39.598,
     "max_age_hours": 36,
-    "stale": false,
-    "verdict": "OK"
+    "stale": true,
+    "verdict": "WARN"
   },
   "requirements_queue": {
     "present": true,
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 62,
-    "latest_id": "D-2026-12-28-31",
-    "latest_at": "2026-12-28T21:42:00+01:00",
-    "ledger_sha256": "8c36ea8c01ccbedab9b967c26502371d94b19d280d45c91435ffd1e7d91cedb7"
+    "total": 63,
+    "latest_id": "D-2026-12-28-32",
+    "latest_at": "2026-12-28T22:10:00+01:00",
+    "ledger_sha256": "411eb345b8623abe6624d74c34a6d102ec005ce6514a1ed7eff365b82f86fc96"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,19 +273,19 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "7cf8a6629676",
-    "origin_sha": "7cf8a6629676",
-    "gitlab_sha": "7cf8a6629676",
+    "head_sha": "38c017e3de8b",
+    "origin_sha": "38c017e3de8b",
+    "gitlab_sha": "38c017e3de8b",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 74,
-    "governed_tables_converged": 74,
+    "governed_tables_total": 82,
+    "governed_tables_converged": 82,
     "dynamic_status_models_total": 35,
-    "green_badges_total": 399,
+    "green_badges_total": 415,
     "adverse_alerts_total": 0,
     "modules": {
       "team_roles": 4,
@@ -293,7 +293,7 @@
       "program_scopes": 3,
       "program_issues": 4,
       "goals": 4,
-      "goal_audits": 8,
+      "goal_audits": 12,
       "business_units": 1,
       "processes": 5,
       "legals": 4,
@@ -313,7 +313,7 @@
       "security_policies": 3,
       "security_services": 10,
       "security_service_audits": 10,
-      "security_service_maintenances": 20,
+      "security_service_maintenances": 30,
       "compliance_packages": 6,
       "compliance_items": 709,
       "compliance_findings": 6,
@@ -338,7 +338,7 @@
       "awareness_program_questionnaires": 3,
       "saved_filters": 776,
       "visualisation_settings": 75,
-      "user_field_bindings": 2350,
+      "user_field_bindings": 2368,
       "governance_tags": 370,
       "audit_comments": 27,
       "jurisdiction_countries": 80,
@@ -361,9 +361,17 @@
       "awareness_program_compliant_users": 3,
       "assets_vendor_assessments": 5,
       "business_continuities_processes": 2,
-      "business_continuities_projects": 2
+      "business_continuities_projects": 2,
+      "account_review_feed_rows": 3,
+      "account_review_feed_row_roles": 3,
+      "account_review_feedback_roles": 3,
+      "business_units_legals": 4,
+      "business_continuities_threats": 2,
+      "business_continuities_vulnerabilities": 2,
+      "awareness_program_active_users": 3,
+      "awareness_program_value_logs": 3
     },
-    "open_future_horizons": 127,
+    "open_future_horizons": 141,
     "overdue_horizons": 0,
     "nearest_open_horizon": "2027-03-26",
     "available": true
