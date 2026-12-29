@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T10:09:26Z",
+  "generated_at": "2026-12-29T10:42:12Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "2cc4f1b4ebfee8461c9b7438af66c40f41ce55c1b2c227c604085cdda3522a95",
+  "snapshot_sha256": "7fc256cea5fe4aaeb009aac153df9ef2cbaabcda8aa6e80105f0dc024425cbc9",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -221,8 +221,8 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-29T09:22:13+00:00",
-    "age_hours": 0.787,
+    "written_at": "2026-12-29T10:21:08+00:00",
+    "age_hours": 0.351,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -251,10 +251,10 @@
     "verdict": "OK"
   },
   "decisions": {
-    "total": 73,
-    "latest_id": "D-2026-12-29-10",
-    "latest_at": "2026-12-29T11:10:00+01:00",
-    "ledger_sha256": "d0c6b92947b9d8ab66508785ec5ee079ad3add83d3a8bf8e84818920dfc7adaa"
+    "total": 74,
+    "latest_id": "D-2026-12-29-11",
+    "latest_at": "2026-12-29T11:42:00+01:00",
+    "ledger_sha256": "c5585d211d4df3637a4be3784310dfd314f072f2bb0674ba82b45965ee522d51"
   },
   "governance": {
     "matrix_name": "erambaMultiply",
@@ -273,17 +273,17 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "8a2aa8c81be5",
-    "origin_sha": "8a2aa8c81be5",
-    "gitlab_sha": "8a2aa8c81be5",
+    "head_sha": "07a0adccd8c2",
+    "origin_sha": "07a0adccd8c2",
+    "gitlab_sha": "07a0adccd8c2",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
   "eramba_capabilities": {
     "schema": "ecosystem-ops/eramba-capabilities@1",
     "eramba_version": "3.31.0",
-    "governed_tables_total": 166,
-    "governed_tables_converged": 166,
+    "governed_tables_total": 176,
+    "governed_tables_converged": 176,
     "dynamic_status_models_total": 35,
     "green_badges_total": 434,
     "adverse_alerts_total": 0,
@@ -453,7 +453,17 @@
       "third_party_audit_overtime_graphs": 3,
       "third_party_incident_overtime_graphs": 3,
       "visualisation_settings_users": 3,
-      "visualisation_settings_groups": 3
+      "visualisation_settings_groups": 3,
+      "risk_score_risk_classifications": 3,
+      "object_status_statuses": 3,
+      "object_status_object_statuses": 3,
+      "form_organization_entities": 3,
+      "report_block_filter_settings": 3,
+      "report_block_calendar_settings": 3,
+      "user_templates": 2,
+      "user_templates_groups": 2,
+      "vendor_assessment_files": 5,
+      "dashboard_logs": 3
     },
     "open_future_horizons": 143,
     "overdue_horizons": 0,
