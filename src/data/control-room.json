@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-30T12:37:29Z",
+  "generated_at": "2026-12-30T17:36:46Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "e5ad67551ddc0d5bbdacaeff8f34e6799b53c9a22f9d9bae2e524d189c05e09d",
+  "snapshot_sha256": "48b600d7229bd05d3f7d661dda3735f92950f39afb25fc5a29711eea3e01049c",
   "dependency_track": {
     "projects_total": 157,
     "automation_projects": 49,
@@ -221,8 +221,8 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-30T12:25:59+00:00",
-    "age_hours": 0.192,
+    "written_at": "2026-12-30T17:20:50+00:00",
+    "age_hours": 0.266,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -273,9 +273,9 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "8d75d247dd83",
-    "origin_sha": "8d75d247dd83",
-    "gitlab_sha": "8d75d247dd83",
+    "head_sha": "d2f8e2b41788",
+    "origin_sha": "d2f8e2b41788",
+    "gitlab_sha": "d2f8e2b41788",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
