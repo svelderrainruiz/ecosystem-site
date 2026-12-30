@@ -1,8 +1,8 @@
 {
   "schema_version": "ecosystem-ops/eramba-control-room@1",
-  "generated_at": "2026-12-29T15:07:47Z",
+  "generated_at": "2026-12-30T05:59:30Z",
   "target_instance": "local_instance",
-  "snapshot_sha256": "6a9c74f1cd49e5f9a9c7f3101bb7f3d2e5e619ad32819d8baf38865d86e0a7c3",
+  "snapshot_sha256": "e7e21b958ea4b486c9a5dc16a9be5022b959fcba5d0ce156f97b1fb62d752a6e",
   "dependency_track": {
     "projects_total": 180,
     "automation_projects": 50,
@@ -221,8 +221,8 @@
   },
   "quota": {
     "mode": "free-only",
-    "written_at": "2026-12-29T14:20:52+00:00",
-    "age_hours": 0.782,
+    "written_at": "2026-12-30T05:21:12+00:00",
+    "age_hours": 0.639,
     "max_age_hours": 36,
     "stale": false,
     "verdict": "OK"
@@ -273,9 +273,9 @@
     "verdict": "OK"
   },
   "federation": {
-    "head_sha": "e0d409075c03",
-    "origin_sha": "e0d409075c03",
-    "gitlab_sha": "e0d409075c03",
+    "head_sha": "de024447e092",
+    "origin_sha": "de024447e092",
+    "gitlab_sha": "de024447e092",
     "remotes_in_parity": true,
     "verdict": "OK"
   },
@@ -387,7 +387,7 @@
       "compliance_audit_overtime_graphs": 5,
       "dynamic_status_value_logs": 10,
       "dashboard_kpi_attributes": 10,
-      "mcp_daily_usage_counters": 1,
+      "mcp_daily_usage_counters": 2,
       "assets_policy_exceptions": 1,
       "business_continuities_risk_exceptions": 2,
       "compliance_analysis_findings_compliance_package_items": 5,
